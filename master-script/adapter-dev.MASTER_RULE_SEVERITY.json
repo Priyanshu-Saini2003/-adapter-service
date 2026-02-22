@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "67b2ce88af89f5863a8f7621"
+  },
+  "name": "Low",
+  "color": "#008000"
+},
+  {
+    "_id": {
+      "$oid": "67b2cec0af89f5863a8f7622"
+    },
+    "name": "Medium",
+    "color": "#FFFF00"
+  },
+  {
+    "_id": {
+      "$oid": "67b2cef9af89f5863a8f7623"
+    },
+    "name": "High",
+    "color": "#ffA500"
+  },
+  {
+    "_id": {
+      "$oid": "67b2cf18af89f5863a8f7624"
+    },
+    "name": "Critical",
+    "color": "#FF0000"
+  }]

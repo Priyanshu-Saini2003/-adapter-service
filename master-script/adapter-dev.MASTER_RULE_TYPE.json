@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "67b2ca593265a24815a7aff2"
+  },
+  "rule_type": "Event-based Rule"
+},
+{
+  "_id": {
+    "$oid": "67b2cab43265a24815a7aff3"
+  },
+  "rule_type": "Co-relation Rule"
+}]

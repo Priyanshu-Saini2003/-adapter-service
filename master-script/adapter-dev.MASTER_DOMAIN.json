@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d90"
+  },
+  "name": "Telecommunication"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d91"
+  },
+  "name": "Healthcare"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d92"
+  },
+  "name": "Banking & Financial Services"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d93"
+  },
+  "name": "Government"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d94"
+  },
+  "name": "Energy"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d95"
+  },
+  "name": "EdTech"
+},
+{
+  "_id": {
+    "$oid": "674021f7836fd91183b42d96"
+  },
+  "name": "Manufacturing"
+},
+{
+  "_id": {
+    "$oid": "6985f50be7f23df500cf2c17"
+  },
+  "name": "IT Landscape"
+},
+{
+  "_id": {
+    "$oid": "6879cfb4f175510b61ed46de"
+  },
+  "name": "All"
+}]

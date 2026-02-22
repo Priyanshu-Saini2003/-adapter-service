@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "6740138e6e6dcbb1ecdbad39"
+  },
+  "name": "HTTP(S)",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "674017f46e6dcbb1ecdbad3a"
+  },
+  "name": "REST API",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6740183b6e6dcbb1ecdbad3b"
+  },
+  "name": "Kafka API",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6740189a6e6dcbb1ecdbad3c"
+  },
+  "name": "Kafka Streams",
+  "processingTypeId": "6744533db8a8df4eda3094fe"
+},
+{
+  "_id": {
+    "$oid": "675bd5945543463a908bc900"
+  },
+  "name": "UDP",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6641afe18ebcac7b51139ff5"
+  },
+  "name": "Active MQ",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6641afe18ebcac7b51139ff7"
+  },
+  "name": "SNMP-V1&V2",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6641afe18ebcac7b51139ff8"
+  },
+  "name": "SNMP-V3",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "6641afe18ebcac7b51139ff3"
+  },
+  "name": "TCP",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "68d3d74cca9927d18d0d0ba2"
+  },
+  "name": "RESTAPIV2",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+},
+{
+  "_id": {
+    "$oid": "691c1d82753c398acd4af641"
+  },
+  "name": "AWS CloudWatch",
+  "processingTypeId": "6744533db8a8df4eda3094fe"
+},
+{
+  "_id": {
+    "$oid": "69807a778214dffa3351f54b"
+  },
+  "name": "FTP",
+  "processingTypeId": "674452dfb8a8df4eda3094fd"
+}]

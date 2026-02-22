@@ -1,0 +1,10 @@
+[
+  {
+    "_id": {
+      "$oid": "6954f02c5da944581d96bcc9"
+    },
+    "alertType": "TestNewLink",
+    "serviceId": 1,
+    "subServiceId": 1
+  }
+]

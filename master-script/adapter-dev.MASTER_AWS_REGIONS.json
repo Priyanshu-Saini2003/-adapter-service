@@ -1,0 +1,238 @@
+[{
+  "_id": {
+    "$oid": "691c549ad6e35ed9ada13dfd"
+  },
+  "regionName": "US East (N. Virginia)",
+  "codeName": "us-east-1"
+},
+{
+  "_id": {
+    "$oid": "691c54cbd6e35ed9ada13dfe"
+  },
+  "regionName": "US East (Ohio)",
+  "codeName": "us-east-2"
+},
+{
+  "_id": {
+    "$oid": "691c54f6d6e35ed9ada13dff"
+  },
+  "regionName": "US West (N. California)",
+  "codeName": "us-west-1"
+},
+{
+  "_id": {
+    "$oid": "691c5522d6e35ed9ada13e00"
+  },
+  "regionName": "US West (Oregon)",
+  "codeName": "us-west-2"
+},
+{
+  "_id": {
+    "$oid": "691c5556d6e35ed9ada13e01"
+  },
+  "regionName": "Europe (Frankfurt)",
+  "codeName": "eu-central-1"
+},
+{
+  "_id": {
+    "$oid": "691c5572d6e35ed9ada13e02"
+  },
+  "regionName": "Europe (Ireland)",
+  "codeName": "eu-west-1"
+},
+{
+  "_id": {
+    "$oid": "691c55b9d6e35ed9ada13e03"
+  },
+  "regionName": "Europe (London)",
+  "codeName": "eu-west-2"
+},
+{
+  "_id": {
+    "$oid": "691c5607d6e35ed9ada13e04"
+  },
+  "regionName": "Asia Pacific (Mumbai)",
+  "codeName": "ap-south-1"
+},
+{
+  "_id": {
+    "$oid": "691c5641d6e35ed9ada13e05"
+  },
+  "regionName": "Asia Pacific (Tokyo)",
+  "codeName": "ap-northeast-1"
+},
+{
+  "_id": {
+    "$oid": "691c566dd6e35ed9ada13e06"
+  },
+  "regionName": "Asia Pacific (Singapore)",
+  "codeName": "ap-southeast-1"
+},
+{
+  "_id": {
+    "$oid": "691c568fd6e35ed9ada13e07"
+  },
+  "regionName": "Asia Pacific (Sydney)",
+  "codeName": "ap-southeast-2"
+},
+{
+  "_id": {
+    "$oid": "691c56bfd6e35ed9ada13e08"
+  },
+  "regionName": "Canada (Central)",
+  "codeName": "ca-central-1"
+},
+{
+  "_id": {
+    "$oid": "691c56f6d6e35ed9ada13e09"
+  },
+  "regionName": "South America (São Paulo)",
+  "codeName": "sa-east-1"
+},
+{
+  "_id": {
+    "$oid": "691c576dd6e35ed9ada13e0a"
+  },
+  "regionName": "Africa (Cape Town)",
+  "codeName": "af-south-1"
+},
+{
+  "_id": {
+    "$oid": "691c57a4d6e35ed9ada13e0b"
+  },
+  "regionName": "Asia Pacific (Hong Kong)",
+  "codeName": "ap-east-1"
+},
+{
+  "_id": {
+    "$oid": "691c57cdd6e35ed9ada13e0c"
+  },
+  "regionName": "Asia Pacific (Hyderabad)",
+  "codeName": "ap-south-2"
+},
+{
+  "_id": {
+    "$oid": "691c57f9d6e35ed9ada13e0d"
+  },
+  "regionName": "Asia Pacific (Jakarta)",
+  "codeName": "ap-southeast-3"
+},
+{
+  "_id": {
+    "$oid": "691c5820d6e35ed9ada13e0e"
+  },
+  "regionName": "Asia Pacific (Malaysia",
+  "codeName": "ap-southeast-5"
+},
+{
+  "_id": {
+    "$oid": "691c583fd6e35ed9ada13e0f"
+  },
+  "regionName": "Asia Pacific (Melbourne)",
+  "codeName": "ap-southeast-4"
+},
+{
+  "_id": {
+    "$oid": "691c58eed6e35ed9ada13e10"
+  },
+  "regionName": "Asia Pacific (New Zealand)",
+  "codeName": "ap-southeast-6"
+},
+{
+  "_id": {
+    "$oid": "691c6231d6e35ed9ada13e11"
+  },
+  "regionName": "Asia Pacific (Osaka)",
+  "codeName": "ap-northeast-3"
+},
+{
+  "_id": {
+    "$oid": "691c625ad6e35ed9ada13e12"
+  },
+  "regionName": "Asia Pacific (Seoul)",
+  "codeName": "ap-northeast-2"
+},
+{
+  "_id": {
+    "$oid": "691c6296d6e35ed9ada13e13"
+  },
+  "regionName": "Asia Pacific (Taipei)",
+  "codeName": "ap-east-2"
+},
+{
+  "_id": {
+    "$oid": "691c62bed6e35ed9ada13e14"
+  },
+  "regionName": "Asia Pacific (Thailand)",
+  "codeName": "ap-southeast-7"
+},
+{
+  "_id": {
+    "$oid": "691c62ebd6e35ed9ada13e15"
+  },
+  "regionName": "Canada West (Calgary)",
+  "codeName": "ca-west-1"
+},
+{
+  "_id": {
+    "$oid": "691c6332d6e35ed9ada13e16"
+  },
+  "regionName": "Europe (Milan)",
+  "codeName": "eu-south-1"
+},
+{
+  "_id": {
+    "$oid": "691c634ed6e35ed9ada13e17"
+  },
+  "regionName": "Europe (Paris)",
+  "codeName": "eu-west-3"
+},
+{
+  "_id": {
+    "$oid": "691c6368d6e35ed9ada13e18"
+  },
+  "regionName": "Europe (Spain)",
+  "codeName": "eu-south-2"
+},
+{
+  "_id": {
+    "$oid": "691c6382d6e35ed9ada13e19"
+  },
+  "regionName": "Europe (Stockholm)",
+  "codeName": "eu-north-1"
+},
+{
+  "_id": {
+    "$oid": "691c639ad6e35ed9ada13e1a"
+  },
+  "regionName": "Europe (Zurich)",
+  "codeName": "eu-central-2"
+},
+{
+  "_id": {
+    "$oid": "691c63b0d6e35ed9ada13e1b"
+  },
+  "regionName": "Israel (Tel Aviv)",
+  "codeName": "il-central-1"
+},
+{
+  "_id": {
+    "$oid": "691c63c9d6e35ed9ada13e1c"
+  },
+  "regionName": "Mexico (Central)",
+  "codeName": "mx-central-1"
+},
+{
+  "_id": {
+    "$oid": "691c63e3d6e35ed9ada13e1d"
+  },
+  "regionName": "Middle East (Bahrain)",
+  "codeName": "me-south-1"
+},
+{
+  "_id": {
+    "$oid": "691c63fbd6e35ed9ada13e1e"
+  },
+  "regionName": "Middle East (UAE)",
+  "codeName": "me-central-1"
+}]

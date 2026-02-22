@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af92"
+  },
+  "name": "Up to one digit(1/4)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af93"
+  },
+  "name": "Up to two digit(21/25)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af94"
+  },
+  "name": "Up to three digit(312/943)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af95"
+  },
+  "name": "as halves(1/2)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af96"
+  },
+  "name": "as quarters(2/4)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af97"
+  },
+  "name": "as eighths(4/8)"
+},
+{
+  "_id": {
+    "$oid": "67874b2b84933951d1d5af98"
+  },
+  "name": "as sixteenths(8/16)"
+}]

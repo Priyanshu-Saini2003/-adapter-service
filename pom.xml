@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.in2it.cats</groupId>
+	<artifactId>adapter-config</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>adapter-config</name>
+	<packaging>pom</packaging>
+	<properties>
+		<java.version>17</java.version>
+		<maven.compiler.source>17</maven.compiler.source>
+		<maven.compiler.target>17</maven.compiler.target>
+		<sonar.exclusions>
+			adapter-config-entity/**,
+			adapter-config-client/**,
+			adapter-config-persistence/**,
+			adapter-config-model/**
+		</sonar.exclusions>
+	</properties>
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>3.3.4</version>
+		<relativePath /> <!-- lookup parent from repository -->
+	</parent>
+
+	<modules>
+		<module>adapter-config-entity</module>
+		<module>adapter-config-client</module>
+		<module>adapter-config-persistence</module>
+		<module>adapter-config-core</module>
+		<module>adapter-config-model</module>
+		<module>adapter-config-web</module>
+	</modules>
+<build>
+	<plugins>
+		<plugin>
+			<groupId>org.sonarsource.scanner.maven</groupId>
+			<artifactId>sonar-maven-plugin</artifactId>
+			<version>3.11.0.3922</version>
+		</plugin>
+	</plugins>
+</build>
+</project>

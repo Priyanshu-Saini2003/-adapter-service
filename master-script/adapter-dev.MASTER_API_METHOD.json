@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68d0ec35c2c7ae23e2761e48"
+  },
+  "name": "GET"
+},
+{
+  "_id": {
+    "$oid": "68d0ec48c2c7ae23e2761e49"
+  },
+  "name": "POST"
+},
+{
+  "_id": {
+    "$oid": "68d0ec59c2c7ae23e2761e4a"
+  },
+  "name": "PUT"
+},
+{
+  "_id": {
+    "$oid": "68d0ec69c2c7ae23e2761e4b"
+  },
+  "name": "PATCH"
+},
+{
+  "_id": {
+    "$oid": "68d0ec7bc2c7ae23e2761e4c"
+  },
+  "name": "DELETE"
+}]

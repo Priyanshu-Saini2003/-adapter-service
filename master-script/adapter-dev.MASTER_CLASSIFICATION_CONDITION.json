@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "6777cccad0128cd191779277"
+  },
+  "condition_name": "Matches",
+  "key_name": "matches"
+},
+{
+  "_id": {
+    "$oid": "6777cccad0128cd191779278"
+  },
+  "condition_name": "Does Not Match",
+  "key_name": "does_not_matches"
+},
+{
+  "_id": {
+    "$oid": "6777cccad0128cd191779279"
+  },
+  "condition_name": "Contains",
+  "key_name": "contains"
+},
+{
+  "_id": {
+    "$oid": "6777cccad0128cd19177927a"
+  },
+  "condition_name": "Does Not Contains",
+  "key_name": "not_contains"
+},
+{
+  "_id": {
+    "$oid": "67b5d1965f464dc1de815986"
+  },
+  "condition_name": "Less Than",
+  "key_name": "less_than"
+},
+{
+  "_id": {
+    "$oid": "67b5d1f05f464dc1de815987"
+  },
+  "condition_name": "Greater Than",
+  "key_name": "greater_than"
+},
+{
+  "_id": {
+    "$oid": "67b5d2415f464dc1de815988"
+  },
+  "condition_name": "Less Than or Equals",
+  "key_name": "less_than_or_equals"
+},
+{
+  "_id": {
+    "$oid": "67b5d25d5f464dc1de815989"
+  },
+  "condition_name": "Greater Than or Equals",
+  "key_name": "greater_than_or_equals"
+}]

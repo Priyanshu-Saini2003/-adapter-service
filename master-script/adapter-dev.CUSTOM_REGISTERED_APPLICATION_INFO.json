@@ -1,0 +1,98 @@
+[{
+  "_id": {
+    "$oid": "6744707a062db224f4ae23a6"
+  },
+  "applicationName": "Sink Elastic",
+  "registeredApplicationName": "sinkElastic"
+},
+{
+  "_id": {
+    "$oid": "6744707a066db224f4ae23a6"
+  },
+  "applicationName": "Source Elastic",
+  "registeredApplicationName": "sourceElastic"
+},
+{
+  "_id": {
+    "$oid": "67651936ec6c23117108cda6"
+  },
+  "applicationName": "Kafka Streams",
+  "registeredApplicationName": "sourceKafka1"
+},
+{
+  "_id": {
+    "$oid": "6785fd6738f292332b48867a"
+  },
+  "applicationName": "Processor",
+  "registeredApplicationName": "processorGrok"
+},
+{
+  "_id": {
+    "$oid": "6788b45838f292332b488699"
+  },
+  "applicationName": "Classification",
+  "registeredApplicationName": "processorDataclassification1"
+},
+{
+  "_id": {
+    "$oid": "678f3ab5ec6a88781cace2b7"
+  },
+  "applicationName": "JsonProcessor",
+  "registeredApplicationName": "processorJson"
+},
+{
+  "_id": {
+    "$oid": "678f3b7fec6a88781cace2b9"
+  },
+  "applicationName": "XmlToJsonProcessor",
+  "registeredApplicationName": "processorXmlToJson"
+},
+{
+  "_id": {
+    "$oid": "67bd53589a8288da296c95b8"
+  },
+  "applicationName": "Rule Builder",
+  "registeredApplicationName": "alertEngine"
+},
+{
+  "_id": {
+    "$oid": "68149f6984279ca6f3fda865"
+  },
+  "applicationName": "Syslog Processor",
+  "registeredApplicationName": "syslogProcessor"
+},
+{
+  "_id": {
+    "$oid": "683d396c6a89de3fdb25d727"
+  },
+  "applicationName": "Data Mapper",
+  "registeredApplicationName": "processorMapper"
+},
+{
+  "_id": {
+    "$oid": "68d61757d94208bb21d1d888"
+  },
+  "applicationName": "RESTAPIV2",
+  "registeredApplicationName": "restApi"
+},
+{
+  "_id": {
+    "$oid": "68f9deb83c42e7cdfc892b7a"
+  },
+  "applicationName": "Script Processor",
+  "registeredApplicationName": "processorScript1"
+},
+{
+  "_id": {
+    "$oid": "691eca3d5b322cd5646c0af1"
+  },
+  "applicationName": "AWS CloudWatch",
+  "registeredApplicationName": "sourceCloudWatch"
+},
+{
+  "_id": {
+    "$oid": "698084788214dffa3351f550"
+  },
+  "applicationName": "FTP",
+  "registeredApplicationName": "sourceSftp"
+}]

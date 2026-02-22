@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "67b2d100af89f5863a8f7626"
+  },
+  "name": "Email"
+},
+  {
+    "_id": {
+      "$oid": "67b2d115af89f5863a8f7627"
+    },
+    "name": "Open Ticket"
+  }]

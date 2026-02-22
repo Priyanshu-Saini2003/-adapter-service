@@ -1,0 +1,1566 @@
+[{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23a5"
+  },
+  "name": "5G"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23a6"
+  },
+  "name": "Network Deployment"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23a7"
+  },
+  "name": "Telecom Infrastructure"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23a8"
+  },
+  "name": "SDN"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23a9"
+  },
+  "name": "Software Defined Networks"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23aa"
+  },
+  "name": "NFV"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ab"
+  },
+  "name": "Network Virtualization"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ac"
+  },
+  "name": "VoIP"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ad"
+  },
+  "name": "Voice Communication"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ae"
+  },
+  "name": "Unified Communications"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23af"
+  },
+  "name": "SIP"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b0"
+  },
+  "name": "Voice over IP"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b1"
+  },
+  "name": "Telecommunication"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b2"
+  },
+  "name": "IMS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b3"
+  },
+  "name": "MVNO"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b4"
+  },
+  "name": "Mobile Virtual Network Operator"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b5"
+  },
+  "name": "OTT"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b6"
+  },
+  "name": "Over The Top"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b7"
+  },
+  "name": "Instant Messaging"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b8"
+  },
+  "name": "UCaaS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23b9"
+  },
+  "name": "Cloud Communications"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ba"
+  },
+  "name": "DDoS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23bb"
+  },
+  "name": "Cybersecurity"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23bc"
+  },
+  "name": "Network Protection"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23bd"
+  },
+  "name": "Encryption"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23be"
+  },
+  "name": "SSL/TLS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c0"
+  },
+  "name": "Authentication"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c1"
+  },
+  "name": "Identity Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c2"
+  },
+  "name": "Single Sign-On (SSO)"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c3"
+  },
+  "name": "BSS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c4"
+  },
+  "name": "Business Support Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c5"
+  },
+  "name": "Billing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c6"
+  },
+  "name": "OSS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c7"
+  },
+  "name": "Operational Support Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c8"
+  },
+  "name": "Telecom Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23c9"
+  },
+  "name": "CRM"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ca"
+  },
+  "name": "Customer Relationship Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23cb"
+  },
+  "name": "Salesforce"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23cd"
+  },
+  "name": "Data Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ce"
+  },
+  "name": "Telecom Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d0"
+  },
+  "name": "Data Science"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d1"
+  },
+  "name": "Forecasting"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d2"
+  },
+  "name": "Churn Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d3"
+  },
+  "name": "Customer Retention"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d4"
+  },
+  "name": "Predictive Modeling"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d5"
+  },
+  "name": "EHR"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d6"
+  },
+  "name": "Electronic Health Records"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d7"
+  },
+  "name": "Healthcare IT"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d8"
+  },
+  "name": "HIE"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23d9"
+  },
+  "name": "Health Information Exchange"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23da"
+  },
+  "name": "Interoperability"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23db"
+  },
+  "name": "HMS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23dc"
+  },
+  "name": "Health Management System"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23dd"
+  },
+  "name": "Clinical Software"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23de"
+  },
+  "name": "Telemedicine"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23df"
+  },
+  "name": "Remote Healthcare"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e0"
+  },
+  "name": "Telehealth"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e1"
+  },
+  "name": "Remote Monitoring"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e2"
+  },
+  "name": "Wearables"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e3"
+  },
+  "name": "Health Monitoring"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e4"
+  },
+  "name": "IoT"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e5"
+  },
+  "name": "Medical IoT"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e6"
+  },
+  "name": "Healthcare Devices"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e7"
+  },
+  "name": "Predictive Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e8"
+  },
+  "name": "Health Insights"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23e9"
+  },
+  "name": "AI in Healthcare"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ea"
+  },
+  "name": "Clinical Decision Support"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ec"
+  },
+  "name": "Healthcare Informatics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ed"
+  },
+  "name": "AI Diagnostics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ee"
+  },
+  "name": "Machine Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ef"
+  },
+  "name": "Healthcare AI"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f0"
+  },
+  "name": "Personalized Medicine"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f1"
+  },
+  "name": "AI"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f2"
+  },
+  "name": "Genomic Medicine"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f3"
+  },
+  "name": "HIPAA"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f4"
+  },
+  "name": "Compliance"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f5"
+  },
+  "name": "Healthcare Security"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f7"
+  },
+  "name": "Healthcare Blockchain"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f8"
+  },
+  "name": "Data Security"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23f9"
+  },
+  "name": "Drug Discovery"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23fa"
+  },
+  "name": "AI in Pharma"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23fb"
+  },
+  "name": "Pharmaceutical Research"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23fc"
+  },
+  "name": "Clinical Trials"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23fd"
+  },
+  "name": "Pharmaceutical Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23fe"
+  },
+  "name": "CTMS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae23ff"
+  },
+  "name": "Radiology AI"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2400"
+  },
+  "name": "Medical Imaging"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2401"
+  },
+  "name": "Diagnostic Imaging"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2402"
+  },
+  "name": "Healthcare Imaging"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2403"
+  },
+  "name": "Radiology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2404"
+  },
+  "name": "Genomics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2405"
+  },
+  "name": "DNA Sequencing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2406"
+  },
+  "name": "Biotechnology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2407"
+  },
+  "name": "Genomic Analysis"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2408"
+  },
+  "name": "Bioinformatics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2409"
+  },
+  "name": "Genetic Research"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240a"
+  },
+  "name": "Core Banking"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240b"
+  },
+  "name": "Banking Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240c"
+  },
+  "name": "Financial Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240d"
+  },
+  "name": "Real-Time Processing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240e"
+  },
+  "name": "Financial Transactions"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae240f"
+  },
+  "name": "Payment Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2410"
+  },
+  "name": "Mobile Banking"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2411"
+  },
+  "name": "Fintech"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2412"
+  },
+  "name": "Digital Banking"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2413"
+  },
+  "name": "Open Banking"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2414"
+  },
+  "name": "Banking APIs"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2415"
+  },
+  "name": "Digital Wallets"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2416"
+  },
+  "name": "Payments"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2417"
+  },
+  "name": "Payment Gateway"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2418"
+  },
+  "name": "Online Payments"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae241a"
+  },
+  "name": "Cryptocurrency"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae241b"
+  },
+  "name": "Decentralized Finance (DeFi)"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae241c"
+  },
+  "name": "NFC"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae241d"
+  },
+  "name": "Contactless Payments"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae241e"
+  },
+  "name": "RegTech"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2420"
+  },
+  "name": "Financial Regulations"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2421"
+  },
+  "name": "AML"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2422"
+  },
+  "name": "Anti-Money Laundering"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2423"
+  },
+  "name": "Financial Security"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2424"
+  },
+  "name": "KYC"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2425"
+  },
+  "name": "Know Your Customer"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2426"
+  },
+  "name": "Identity Verification"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2427"
+  },
+  "name": "AI Fraud Detection"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2428"
+  },
+  "name": "Financial Fraud"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2429"
+  },
+  "name": "Security"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242a"
+  },
+  "name": "Behavioral Biometrics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242b"
+  },
+  "name": "Fraud Prevention"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242c"
+  },
+  "name": "Algorithmic Trading"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242d"
+  },
+  "name": "Stock Trading"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242e"
+  },
+  "name": "Robo-Advisors"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae242f"
+  },
+  "name": "Investment"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2430"
+  },
+  "name": "InsurTech"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2431"
+  },
+  "name": "Insurance Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2432"
+  },
+  "name": "Claims Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2433"
+  },
+  "name": "Claims Processing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2434"
+  },
+  "name": "Smart Contracts"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2435"
+  },
+  "name": "Decentralized Applications"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2436"
+  },
+  "name": "Credit Scoring"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2437"
+  },
+  "name": "Financial Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2438"
+  },
+  "name": "BI"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2439"
+  },
+  "name": "Digital Identity"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243a"
+  },
+  "name": "E-Government"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243b"
+  },
+  "name": "GovTech"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243c"
+  },
+  "name": "Public Services"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243d"
+  },
+  "name": "Government Portals"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243e"
+  },
+  "name": "Predictive Policing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae243f"
+  },
+  "name": "Law Enforcement"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2440"
+  },
+  "name": "Public Safety"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2441"
+  },
+  "name": "Video Surveillance"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2442"
+  },
+  "name": "Security Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2443"
+  },
+  "name": "Facial Recognition"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2444"
+  },
+  "name": "Surveillance"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2445"
+  },
+  "name": "Big Data"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2446"
+  },
+  "name": "Government Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2447"
+  },
+  "name": "Public Sector"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2448"
+  },
+  "name": "Open Data"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2449"
+  },
+  "name": "Government Transparency"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244a"
+  },
+  "name": "Data Sharing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244b"
+  },
+  "name": "Smart Cities"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244c"
+  },
+  "name": "Urban Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244d"
+  },
+  "name": "Urban Mobility"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244e"
+  },
+  "name": "Transportation"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae244f"
+  },
+  "name": "Solar"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2450"
+  },
+  "name": "Renewable Energy"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2451"
+  },
+  "name": "Clean Tech"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2452"
+  },
+  "name": "Wind"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2453"
+  },
+  "name": "Bioenergy"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2454"
+  },
+  "name": "Sustainability"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2455"
+  },
+  "name": "Energy Storage"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2456"
+  },
+  "name": "Battery"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2457"
+  },
+  "name": "Grid Storage"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2458"
+  },
+  "name": "Smart Grid"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2459"
+  },
+  "name": "Smart Metering"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae245a"
+  },
+  "name": "Energy Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae245b"
+  },
+  "name": "Demand Response"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae245c"
+  },
+  "name": "Energy Optimization"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae245e"
+  },
+  "name": "Energy Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae245f"
+  },
+  "name": "Energy Efficiency"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2460"
+  },
+  "name": "Seismic Imaging"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2461"
+  },
+  "name": "Oil & Gas"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2462"
+  },
+  "name": "Geophysics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2463"
+  },
+  "name": "Automated Drilling"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2464"
+  },
+  "name": "LMS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2465"
+  },
+  "name": "Education Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2466"
+  },
+  "name": "Learning Platforms"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2467"
+  },
+  "name": "Virtual Classrooms"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2468"
+  },
+  "name": "Collaboration"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2469"
+  },
+  "name": "Video Conferencing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246a"
+  },
+  "name": "E-Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246b"
+  },
+  "name": "Online Courses"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246c"
+  },
+  "name": "MOOC"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246d"
+  },
+  "name": "Adaptive Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246e"
+  },
+  "name": "AI in Education"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae246f"
+  },
+  "name": "Automated Grading"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2470"
+  },
+  "name": "Gamification"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2471"
+  },
+  "name": "Learning Games"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2472"
+  },
+  "name": "Interactive Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2473"
+  },
+  "name": "Digital Content"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2474"
+  },
+  "name": "Educational Media"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2475"
+  },
+  "name": "Video Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2476"
+  },
+  "name": "Podcasts"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2477"
+  },
+  "name": "Assessment"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2478"
+  },
+  "name": "Exams"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2479"
+  },
+  "name": "VR"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247a"
+  },
+  "name": "AR"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247b"
+  },
+  "name": "Immersive Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247c"
+  },
+  "name": "Learning Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247d"
+  },
+  "name": "Educational Data"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247e"
+  },
+  "name": "M-Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae247f"
+  },
+  "name": "Mobile Apps"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2480"
+  },
+  "name": "Content Creation"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2481"
+  },
+  "name": "Course Development"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2482"
+  },
+  "name": "SIS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2483"
+  },
+  "name": "Student Data"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2484"
+  },
+  "name": "Education Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2485"
+  },
+  "name": "Cloud Education"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2486"
+  },
+  "name": "SaaS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2487"
+  },
+  "name": "Collaborative Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2488"
+  },
+  "name": "Digital Credentials"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2489"
+  },
+  "name": "Badges"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248a"
+  },
+  "name": "Social Learning"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248b"
+  },
+  "name": "School Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248c"
+  },
+  "name": "Administrative Software"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248d"
+  },
+  "name": "CMS"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248e"
+  },
+  "name": "Courseware"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae248f"
+  },
+  "name": "E-Assessment"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2490"
+  },
+  "name": "Certification"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2491"
+  },
+  "name": "Testing Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2492"
+  },
+  "name": "Simulations"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2493"
+  },
+  "name": "Virtual Labs"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2494"
+  },
+  "name": "Training Technology"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2495"
+  },
+  "name": "IIoT"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2496"
+  },
+  "name": "Smart Manufacturing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2497"
+  },
+  "name": "Industry 4.0"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2498"
+  },
+  "name": "Robotics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae2499"
+  },
+  "name": "Additive Manufacturing"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249a"
+  },
+  "name": "Prototyping"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249b"
+  },
+  "name": "CAD"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249c"
+  },
+  "name": "Design Software"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249d"
+  },
+  "name": "CAM"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249e"
+  },
+  "name": "CNC"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae249f"
+  },
+  "name": "PLM"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a0"
+  },
+  "name": "Product Development"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a1"
+  },
+  "name": "Supply Chain"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a2"
+  },
+  "name": "MES"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a3"
+  },
+  "name": "Manufacturing Execution"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a4"
+  },
+  "name": "ERP"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a5"
+  },
+  "name": "Enterprise Management"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a6"
+  },
+  "name": "Digital Twin"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a7"
+  },
+  "name": "Simulation"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24a9"
+  },
+  "name": "Quality Control"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24aa"
+  },
+  "name": "Inspection Systems"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24ab"
+  },
+  "name": "Analytics"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24ac"
+  },
+  "name": "Data Visualization"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24ad"
+  },
+  "name": "Smart Factory"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24ae"
+  },
+  "name": "Connected Machines"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24b0"
+  },
+  "name": "Traceability"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24b1"
+  },
+  "name": "Warehouse Automation"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24b2"
+  },
+  "name": "Precision Engineering"
+},
+{
+  "_id": {
+    "$oid": "6744707a055db225f4ae24b3"
+  },
+  "name": "Logistics"
+}]

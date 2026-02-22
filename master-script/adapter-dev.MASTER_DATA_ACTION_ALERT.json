@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "6888a964795f9628f9a24440"
+  },
+  "action_alert": "Incident Ticketing (ITSM)",
+  "_class": "com.in2it.cats.adapter.v2.entity.ActionAlertEntity"
+},
+{
+  "_id": {
+    "$oid": "696a072d67a7e597f5163a77"
+  },
+  "action_alert": "Incident Management",
+  "_class": "com.in2it.cats.adapter.v2.entity.ActionAlertEntity"
+},
+{
+  "_id": {
+    "$oid": "696a074167a7e597f5163a79"
+  },
+  "action_alert": "Alert Notification",
+  "_class": "com.in2it.cats.adapter.v2.entity.ActionAlertEntity"
+},
+{
+  "_id": {
+    "$oid": "696a075e67a7e597f5163a7b"
+  },
+  "action_alert": "Remediation",
+  "_class": "com.in2it.cats.adapter.v2.entity.ActionAlertEntity"
+}]

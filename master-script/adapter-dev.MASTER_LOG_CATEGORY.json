@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "68494d77f48aa912721e22b4"
+  },
+  "category": "ApplicationLogs"
+},
+{
+  "_id": {
+    "$oid": "68494dddf48aa912721e22b6"
+  },
+  "category": "DistributedTraces"
+},
+{
+  "_id": {
+    "$oid": "68494deef48aa912721e22b7"
+  },
+  "category": "Metrics"
+},
+{
+  "_id": {
+    "$oid": "68494e08f48aa912721e22b8"
+  },
+  "category": "SecurityLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e17f48aa912721e22b9"
+  },
+  "category": "AuditLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e28f48aa912721e22ba"
+  },
+  "category": "SystemLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e34f48aa912721e22bb"
+  },
+  "category": "PerformanceLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e43f48aa912721e22bc"
+  },
+  "category": "NetworkLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e52f48aa912721e22bd"
+  },
+  "category": "BusinessEventLogs"
+},
+{
+  "_id": {
+    "$oid": "68494e63f48aa912721e22be"
+  },
+  "category": "DatabaseLogs"
+}]

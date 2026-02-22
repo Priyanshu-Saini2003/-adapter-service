@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "68d0e830c2c7ae23e2761e3e"
+  },
+  "name": "NONE"
+},
+{
+  "_id": {
+    "$oid": "68d0e88fc2c7ae23e2761e3f"
+  },
+  "name": "BASIC"
+},
+{
+  "_id": {
+    "$oid": "68d0e8a3c2c7ae23e2761e40"
+  },
+  "name": "BEARER"
+},
+{
+  "_id": {
+    "$oid": "68d0e8edc2c7ae23e2761e41"
+  },
+  "name": "API_KEY"
+}]

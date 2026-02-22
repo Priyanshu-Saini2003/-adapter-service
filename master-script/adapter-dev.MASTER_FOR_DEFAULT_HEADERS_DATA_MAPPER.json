@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "682ed78e12a75027f0cd3118"
+  },
+  "fields": "Date",
+  "data_type": "Date",
+  "description": "Captures the calender date when the event or record was created."
+},
+{
+  "_id": {
+    "$oid": "682ed7ff12a75027f0cd3119"
+  },
+  "fields": "Time",
+  "data_type": "Timestamp",
+  "description": "Records the exact time of the event or schema entry."
+},
+{
+  "_id": {
+    "$oid": "682ed81512a75027f0cd311a"
+  },
+  "fields": "Host",
+  "data_type": "String",
+  "description": "Identifies the source machine or system that generated the data."
+}]

@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "68f72375bc30cf75b79fc413"
+  },
+  "language": "Python",
+  "script": "\nimport json\nimport sys\n \ntry:\n    input_data = json.loads(rawMessage)\n \n    event_id = input_data.get(\"eventId\", \"\")\n    domain = input_data.get(\"domain\", \"\")\n    oem = input_data.get(\"oem\", \"\")\n    timestamp = input_data.get(\"timestamp\", \"\")\n \n    result = json.dumps({\n        \"status\": \"processed\",\n        \"event_id\": event_id,\n        \"domain\": domain,\n        \"oem\": oem,\n        \"received_at\": timestamp\n    })\n \nexcept Exception as e:\n    result = json.dumps({\"error\": str(e)})\n \nprint(result)"
+},
+{
+  "_id": {
+    "$oid": "68f724bdbc30cf75b79fc415"
+  },
+  "language": "JavaScript",
+  "script": "// Define resultKey, domainKey, and oemKey dynamically based on rawMessage's Body_notify_topic\nconst resultKey = 'result_' + rawMessage.Body_notify_topic;\nconst domainKey = 'domain_' + rawMessage.Body_notify_topic.toLowerCase();\nconst oemKey = 'vendor_' + rawMessage.Body_notify_topic.toLowerCase();\n\n// Create the result object with dynamic keys and values\nconst result = {\n  [resultKey]: 'processing_completed',\n  [domainKey]: {\n    connection_info: rawMessage.Body_notify_topic\n  },\n  [oemKey]: rawMessage.oem || 'unknown_vendor'\n};\n\n// Return the result object\nresult;\n"
+}]

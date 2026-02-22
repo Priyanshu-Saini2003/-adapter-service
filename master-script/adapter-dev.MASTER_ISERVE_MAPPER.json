@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "68aeae41bc9c1bc226ada0da"
+  },
+  "version": 1,
+  "operation": "core/create",
+  "org_id": 1,
+  "caller_id": 30,
+  "availability": "no",
+  "vendor_reference_number": "NA",
+  "service_id": 3,
+  "group": 8,
+  "servicesubcategory_id": 275,
+  "functionalci_id": 1890,
+  "output_fields": "id, ref",
+  "class_name": "Incident",
+  "authorization": "Basic YXB1cnY6QWRtaW5AMTIz",
+  "cookie": "itop-bf797dc42e6afd131aa2f460c4778b45=8imo26133rn3h0seoqcke3ujk8",
+  "iprocess_version": "1",
+  "iprocess_priority": 1
+}]

@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "67e675f4be2df74444a51f97"
+  },
+  "chunk_type": "JSON",
+  "oem": "CISCO",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "67e6771ebe2df74444a51f9a"
+  },
+  "chunk_type": "JSON",
+  "oem": "HUAWEI",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "67e677e7be2df74444a51f9d"
+  },
+  "chunk_type": "JSON",
+  "oem": "LINUX",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "67e6782cbe2df74444a51f9e"
+  },
+  "chunk_type": "syslog",
+  "oem": "SYSLOG",
+  "name": "greedy data parser 4",
+  "pattern": "%{GREEDYDATA:greedydata1} %{GREEDYDATA:greedydata2} %{GREEDYDATA:greedydata3} %{GREEDYDATA:greedydata4}"
+},
+{
+  "_id": {
+    "$oid": "67f797117236ef6ae89fadcb"
+  },
+  "chunk_type": "JSON",
+  "oem": "OPENNMS",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682739d558c8aabbe97437e5"
+  },
+  "chunk_type": "JSON",
+  "oem": "SNMP TRAPS",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b06c3e00c07a6d8f61b1c"
+  },
+  "chunk_type": "JSON",
+  "oem": "NCE",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b0837e00c07a6d8f61b2b"
+  },
+  "chunk_type": "JSON",
+  "oem": "TACAS",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b0842e00c07a6d8f61b2d"
+  },
+  "chunk_type": "JSON",
+  "oem": "MSSQL",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b084ee00c07a6d8f61b2f"
+  },
+  "chunk_type": "JSON",
+  "oem": "POSTGRESQL",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b0869e00c07a6d8f61b32"
+  },
+  "chunk_type": "JSON",
+  "oem": "LDAP",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b0876e00c07a6d8f61b34"
+  },
+  "chunk_type": "JSON",
+  "oem": "WINDOWS",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "682b1f6a6057dcb58b918e08"
+  },
+  "chunk_type": "syslog",
+  "oem": "SYSLOG",
+  "name": "SP1",
+  "pattern": "%{SYSLOGTIMESTAMP:timestamp} (?<hostname>[A-Za-z0-9_\\-]+) %%%{INT:module_id}(?<module>[A-Za-z]+)/%{INT:priority}/%{WORD:sub_module}\\(%{WORD:log_level}\\)\\[%{INT:log_id}\\]%{GREEDYDATA:description}"
+},
+{
+  "_id": {
+    "$oid": "6800a4455a36661e76f8aed6"
+  },
+  "chunk_type": "syslog",
+  "oem": "SYSLOG",
+  "name": "SP2",
+  "pattern": "%{SYSLOGTIMESTAMP:timestamp} (?<hostname>[A-Za-z0-9_\\-]+) %%%{INT:module_id}(?<module>[A-Za-z]+)/%{INT:priority}/%{WORD:sub_module}\\(%{WORD:log_level}\\)%{GREEDYDATA:description}"
+},
+{
+  "_id": {
+    "$oid": "685d5f09242ecbe7352f8213"
+  },
+  "chunk_type": "Syslog",
+  "oem": "HUAWEI",
+  "name": "greedy data parser 4",
+  "pattern": "%{GREEDYDATA:greedydata1} %{GREEDYDATA:greedydata2} %{GREEDYDATA:greedydata3} %{GREEDYDATA:greedydata4}"
+},
+{
+  "_id": {
+    "$oid": "685e37629b5656997b3ae8c0"
+  },
+  "chunk_type": "Custom",
+  "oem": "Custom",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "685e377b9b5656997b3ae8c2"
+  },
+  "chunk_type": "Custom",
+  "oem": "Custom",
+  "name": "SP1",
+  "pattern": "%{SYSLOGTIMESTAMP:timestamp} (?<hostname>[A-Za-z0-9_\\-]+) %%%{INT:module_id}(?<module>[A-Za-z]+)/%{INT:priority}/%{WORD:sub_module}\\(%{WORD:log_level}\\)\\[%{INT:log_id}\\]%{GREEDYDATA:description}"
+},
+{
+  "_id": {
+    "$oid": "685e37979b5656997b3ae8c4"
+  },
+  "chunk_type": "Custom",
+  "oem": "Custom",
+  "name": "SP2",
+  "pattern": "%{SYSLOGTIMESTAMP:timestamp} (?<hostname>[A-Za-z0-9_\\-]+) %%%{INT:module_id}(?<module>[A-Za-z]+)/%{INT:priority}/%{WORD:sub_module}\\(%{WORD:log_level}\\)%{GREEDYDATA:description}"
+},
+{
+  "_id": {
+    "$oid": "6864eab29268708f805f7dd7"
+  },
+  "chunk_type": "Custom",
+  "oem": "WINDOWS",
+  "name": "Json Parser",
+  "pattern": "##JSON_PARSER##"
+},
+{
+  "_id": {
+    "$oid": "6867a5908720cb102d89756e"
+  },
+  "chunk_type": "Syslog",
+  "oem": "WINDOWS",
+  "name": "greedy data parser 4",
+  "pattern": "%{GREEDYDATA:greedydata1} %{GREEDYDATA:greedydata2} %{GREEDYDATA:greedydata3} %{GREEDYDATA:greedydata4}"
+}]

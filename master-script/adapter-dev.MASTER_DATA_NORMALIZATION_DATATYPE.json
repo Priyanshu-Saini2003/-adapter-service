@@ -1,0 +1,77 @@
+[{
+  "_id": {
+    "$oid": "677682acb350fa044b6d1d75"
+  },
+  "name": "Number",
+  "status": "true"
+},
+  {
+    "_id": {
+      "$oid": "677682d4b350fa044b6d1d76"
+    },
+    "name": "Currency",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "677682e0b350fa044b6d1d77"
+    },
+    "name": "Accounting",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "677682f3b350fa044b6d1d78"
+    },
+    "name": "Date",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "677682fab350fa044b6d1d79"
+    },
+    "name": "Time",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "67768308b350fa044b6d1d7a"
+    },
+    "name": "percentage",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "67768313b350fa044b6d1d7b"
+    },
+    "name": "Fraction",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "6776831eb350fa044b6d1d7c"
+    },
+    "name": "Scientific",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "67768333b350fa044b6d1d7d"
+    },
+    "name": "Text",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "6776833fb350fa044b6d1d7e"
+    },
+    "name": "Special",
+    "status": "true"
+  },
+  {
+    "_id": {
+      "$oid": "6776834eb350fa044b6d1d7f"
+    },
+    "name": "Custom",
+    "status": "true"
+  }]

@@ -1,0 +1,27 @@
+package com.in2it.cats.adapter.dto;
+
+import java.util.List;
+import java.util.Set;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+import lombok.Data;
+
+@Data
+public class ElasticDTO {
+    private List<ElasticSearchFilterGroupDTO> filters;
+    private int page;
+    private int size;
+    private long startTime;
+    private long endTime;
+    private List<String> fields;
+    private String searchText;
+    @JsonProperty("data_lake")
+    private Set<String> dataLake;
+    @JsonProperty("data_warehouse")
+    private Set<String> dataWarehouse;
+    @JsonProperty("date_lake_index_names")
+    private Set<String> dateLakeIndexNames;
+    @JsonProperty("date_warehouse_index_names")
+    private Set<String> dateWarehouseIndexNames;
+}

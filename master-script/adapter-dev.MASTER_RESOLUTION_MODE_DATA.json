@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "67cee3279b795db767481afb"
+  },
+  "name": "Automatic"
+},
+{
+  "_id": {
+    "$oid": "67cee3a49b795db767481afd"
+  },
+  "name": "Manual"
+}]

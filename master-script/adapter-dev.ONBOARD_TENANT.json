@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "67ad6997fd4ef755e05d53b5"
+  },
+  "acl_tenant_id": 182,
+  "product_name": "iMonitor",
+  "product_id": 11,
+  "current_time": {
+    "$date": "2024-11-29T05:25:14.715Z"
+  },
+  "_class": "com.in2it.cats.adapter.entity.OnboardTenantEntity"
+},
+{
+  "_id": {
+    "$oid": "67ad69a6fd4ef755e05d53b7"
+  },
+  "acl_tenant_id": 182,
+  "product_name": "iProcess",
+  "product_id": 3,
+  "current_time": {
+    "$date": "2024-11-29T09:12:36.826Z"
+  },
+  "_class": "com.in2it.cats.adapter.entity.OnboardTenantEntity"
+}]

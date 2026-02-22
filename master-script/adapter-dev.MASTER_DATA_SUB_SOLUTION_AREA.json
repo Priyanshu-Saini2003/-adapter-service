@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "69678f38ef444779ee5084eb"
+  },
+  "sub_solution_area": "Automation",
+  "solution_area": "Network"
+},
+{
+  "_id": {
+    "$oid": "69678f4aef444779ee5084ed"
+  },
+  "sub_solution_area": "Fault",
+  "solution_area": "Network"
+},
+{
+  "_id": {
+    "$oid": "69678f5bef444779ee5084ef"
+  },
+  "sub_solution_area": "Performance",
+  "solution_area": "Network"
+},
+{
+  "_id": {
+    "$oid": "69678f6cef444779ee5084f1"
+  },
+  "sub_solution_area": "Inventory",
+  "solution_area": "Network"
+},
+{
+  "_id": {
+    "$oid": "69678f86ef444779ee5084f3"
+  },
+  "sub_solution_area": "Email",
+  "solution_area": "Colab"
+},
+{
+  "_id": {
+    "$oid": "69678f92ef444779ee5084f5"
+  },
+  "sub_solution_area": "Drive",
+  "solution_area": "Colab"
+}]

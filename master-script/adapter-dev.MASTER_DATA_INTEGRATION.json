@@ -1,0 +1,463 @@
+[{
+  "_id": {
+    "$oid": "6888bf3599e3e12568afcf9a"
+  },
+  "tool_name": "iServe",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Incident Lifecycle"
+},
+{
+  "_id": {
+    "$oid": "6888bf4d99e3e12568afcf9b"
+  },
+  "tool_name": "iServe",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Notification Actions"
+},
+{
+  "_id": {
+    "$oid": "6888bf5b99e3e12568afcf9c"
+  },
+  "tool_name": "iServe",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "CMDB Lookup"
+},
+{
+  "_id": {
+    "$oid": "691c21bb0b4a0f8db3e069d9"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Incident Lifecycle"
+},
+{
+  "_id": {
+    "$oid": "691c21d30b4a0f8db3e069db"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Notification Actions"
+},
+{
+  "_id": {
+    "$oid": "691c22000b4a0f8db3e069dd"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "CMDB Lookup"
+},
+{
+  "_id": {
+    "$oid": "691c796ba2753b04f471fc9f"
+  },
+  "tool_name": "Outlook",
+  "integration_api": [
+    {
+      "url": "send_mail",
+      "method": "",
+      "integration_description": "Send a new mail in outlook for alert triaging.",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "host",
+          "data_type": "String",
+          "value": "00.00.00.00",
+          "mandatory": "yes"
+        },
+        {
+          "name": "subject",
+          "data_type": "String",
+          "value": "Hii",
+          "mandatory": "yes"
+        },
+        {
+          "name": "port",
+          "data_type": "String",
+          "value": "0000",
+          "mandatory": "yes"
+        },
+        {
+          "name": "to",
+          "data_type": "String",
+          "value": "example123@gmial.com",
+          "mandatory": "yes"
+        },
+        {
+          "name": "cc",
+          "data_type": "String",
+          "value": "example456@gmial.com",
+          "mandatory": "yes"
+        },
+        {
+          "name": "body",
+          "data_type": "String",
+          "value": "ExampleTeam",
+          "mandatory": "yes"
+        }
+      ]
+    }
+  ],
+  "integration_name": "Ticket Management - Outlook"
+},
+{
+  "_id": {
+    "$oid": "689c7b3a928509e20a72251a"
+  },
+  "tool_name": "iServe",
+  "integration_api": [
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "Create ticket",
+      "parameters": [
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": " Created by Teamsbot",
+          "mandatory": "yes"
+        },
+        {
+          "name": "title",
+          "data_type": "String",
+          "value": "Server Problem one 4334",
+          "mandatory": "yes"
+        },
+        {
+          "name": "description",
+          "data_type": "String",
+          "value": "VPN is not working proper",
+          "mandatory": "yes"
+        },
+        {
+          "name": "functionalci_id",
+          "data_type": "Number",
+          "value": 490,
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Get",
+      "integration_description": "Incident Tickets",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "json_data",
+          "data_type": "String",
+          "value": "%7b%22operation%22:%20%22core/get%22,%22class%22:%20%22Incident%22,%22key%22:%20%22SELECT%20Incident%20WHERE%20ref='I-000871'%22,%22output_fields%22:%20%22*%22%7d",
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Get",
+      "integration_description": "UserRequest",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "json_data",
+          "data_type": "String",
+          "value": "%7b%22operation%22:%20%22core/get%22,%22class%22:%20%22UserRequest%22,%22key%22:%20%22SELECT%20UserRequest%20WHERE%20ref='R-000853'%22,%22output_fields%22:%20%22*%22%7d",
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "Update the incident status dispatch to assigned",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": "Synchronization from blah...",
+          "mandatory": "yes"
+        },
+        {
+          "name": "key",
+          "data_type": "Number",
+          "value": 1105,
+          "mandatory": "yes"
+        },
+        {
+          "name": "stimulus",
+          "data_type": "String",
+          "value": "ev_assign",
+          "mandatory": "yes"
+        },
+        {
+          "name": "team_id",
+          "data_type": "Number",
+          "value": 537,
+          "mandatory": "yes"
+        },
+        {
+          "name": "agent_id",
+          "data_type": "Number",
+          "value": 826,
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "Incident private_log update WRT id by agent",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": "Synchronization from blah...",
+          "mandatory": "yes"
+        },
+        {
+          "name": "key",
+          "data_type": "Number",
+          "value": 982,
+          "mandatory": "yes"
+        },
+        {
+          "name": "message",
+          "data_type": "String",
+          "value": "Test APIs",
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "Incident public log update WRT id by agent and caller",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": "Synchronization from blah...",
+          "mandatory": "yes"
+        },
+        {
+          "name": "key",
+          "data_type": "Number",
+          "value": 982,
+          "mandatory": "yes"
+        },
+        {
+          "name": "message",
+          "data_type": "String",
+          "value": "Test API",
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "User Request public log update WRT id by caller and agent",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": "Synchronization from blah...",
+          "mandatory": "yes"
+        },
+        {
+          "name": "key",
+          "data_type": "Number",
+          "value": 842,
+          "mandatory": "yes"
+        },
+        {
+          "name": "message",
+          "data_type": "String",
+          "value": "Test API",
+          "mandatory": "yes"
+        }
+      ]
+    },
+    {
+      "url": "https://iserve.cats4u.ai:47102/chatbot/web/webservices/rest.php",
+      "method": "Post",
+      "integration_description": "User Request Private log update WRT id by agent",
+      "parameters": [
+        {
+          "name": "userName",
+          "data_type": "String",
+          "value": "abc",
+          "mandatory": "yes"
+        },
+        {
+          "name": "password",
+          "data_type": "String",
+          "value": "root",
+          "mandatory": "yes"
+        },
+        {
+          "name": "comment",
+          "data_type": "String",
+          "value": "Synchronization from blah...",
+          "mandatory": "yes"
+        },
+        {
+          "name": "key",
+          "data_type": "Number",
+          "value": 843,
+          "mandatory": "yes"
+        },
+        {
+          "name": "message",
+          "data_type": "String",
+          "value": "Test API",
+          "mandatory": "yes"
+        }
+      ]
+    }
+  ],
+  "integration_name": "Ticket Management"
+},
+{
+  "_id": {
+    "$oid": "691c21bb0b4a0f8db3e069d9"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Incident Lifecycle"
+},
+{
+  "_id": {
+    "$oid": "691c21d30b4a0f8db3e069db"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "Notification Actions"
+},
+{
+  "_id": {
+    "$oid": "691c22000b4a0f8db3e069dd"
+  },
+  "tool_name": "Outlook",
+  "_class": "com.in2it.cats.adapter.v2.entity.IntegrationEntity",
+  "integration_name": "CMDB Lookup"
+},
+{
+  "_id": {
+    "$oid": "691c796ba2753b04f471fc9f"
+  },
+  "tool_name": "Outlook",
+  "integration_api": [
+    {
+      "url": "send_mail",
+      "method": "",
+      "integration_description": "Send a new mail in outlook for alert triaging.",
+      "parameters": [
+        {
+          "name": "subject",
+          "data_type": "String",
+          "value": "Hii",
+          "mandatory": "yes"
+        },
+        {
+          "name": "to",
+          "data_type": "String",
+          "value": "example123@gmial.com",
+          "mandatory": "yes"
+        },
+        {
+          "name": "cc",
+          "data_type": "String",
+          "value": "example456@gmial.com",
+          "mandatory": "yes"
+        },
+        {
+          "name": "body",
+          "data_type": "String",
+          "value": "ExampleTeam",
+          "mandatory": "yes"
+        }
+      ]
+    }
+  ],
+  "integration_name": "Ticket Management - Outlook"
+}]

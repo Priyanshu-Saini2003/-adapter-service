@@ -1,0 +1,3056 @@
+[{
+  "_id": {
+    "$oid": "687a2ee87af8164c60fc629e"
+  },
+  "frame_work_name": "Mitre Mapping",
+  "tactics": [
+    {
+      "tactics_name": "Resource Development  TA0042",
+      "techniques": [
+        {
+          "techniques_name": "Acquire Access",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Acquire Infrastructure: T1583",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1583.001    Botnet"
+            },
+            {
+              "sub_techniques_name": "T1583.002    DNS Server"
+            },
+            {
+              "sub_techniques_name": "T1583.003    Domains"
+            },
+            {
+              "sub_techniques_name": "T1583.004    Malvertising"
+            },
+            {
+              "sub_techniques_name": "T1583.005    Server"
+            },
+            {
+              "sub_techniques_name": "T1583.006    Serverless"
+            },
+            {
+              "sub_techniques_name": "T1583.007    Virtual Private Server"
+            },
+            {
+              "sub_techniques_name": "T1583.008    Web Services"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Compromise Accounts ID: T1586",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1586.001    Cloud Accounts"
+            },
+            {
+              "sub_techniques_name": "T1586.002    Email Accounts"
+            },
+            {
+              "sub_techniques_name": "T1586.003    Social Media Accounts"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Compromise Infrastructure ID: T1584",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1584.001    Botnet"
+            },
+            {
+              "sub_techniques_name": "T1584.002    DNS Server"
+            },
+            {
+              "sub_techniques_name": "T1584.003    Domains"
+            },
+            {
+              "sub_techniques_name": "T1584.004    Network Devices"
+            },
+            {
+              "sub_techniques_name": "T1584.005    Server"
+            },
+            {
+              "sub_techniques_name": "T1584.006    Serverless"
+            },
+            {
+              "sub_techniques_name": "T1584.007    Virtual Private Server"
+            },
+            {
+              "sub_techniques_name": "T1584.008    Web Services"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Develop Capabilities ID: T1587",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1587.001   Malware"
+            },
+            {
+              "sub_techniques_name": "T1587.002   Code Signing Capabilities"
+            },
+            {
+              "sub_techniques_name": "T1587.003   Digital Certificates"
+            },
+            {
+              "sub_techniques_name": "T1587.004   Exploits"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Establish Accounts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1585.001    Social Media Accounts"
+            },
+            {
+              "sub_techniques_name": "T1585.002   Email Accounts"
+            },
+            {
+              "sub_techniques_name": "T1585.003    Cloud Accounts"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Obtain Capabilities",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1588.001    Malware"
+            },
+            {
+              "sub_techniques_name": "T1588.002    Tool"
+            },
+            {
+              "sub_techniques_name": "T1588.003    Code Signing Certificates"
+            },
+            {
+              "sub_techniques_name": "T1588.004    Digital Certificates"
+            },
+            {
+              "sub_techniques_name": "T1588.005    Exploits"
+            },
+            {
+              "sub_techniques_name": "T1588.006    Vulnerabilities"
+            },
+            {
+              "sub_techniques_name": "T1588.007    Artificial Intelligence"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Stage Capabilities",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1609.001    Upload Malware"
+            },
+            {
+              "sub_techniques_name": "T1609.002    Upload Tool"
+            },
+            {
+              "sub_techniques_name": "T1609.003    Install Digital Certificate"
+            },
+            {
+              "sub_techniques_name": "T1609.004    Drive-by Target"
+            },
+            {
+              "sub_techniques_name": "T1609.005    Link Target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0001- Initial Access",
+      "techniques": [
+        {
+          "techniques_name": "T1659         Content Injection",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1189         Drive-by Compromise",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1190         Exploit Public-Facing Application",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1133         External Remote Services",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1200         Hardware Additions",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1566          Phishing",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1566.001     Spearphishing Attachment"
+            },
+            {
+              "sub_techniques_name": "T1566.002     Spearphishing Link"
+            },
+            {
+              "sub_techniques_name": "T1566.004     Spearphishing Voice"
+            },
+            {
+              "sub_techniques_name": "T1566.003     Spearphishing via Service"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1091         Replication Through Removable Media",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T 1195         Supply Chain Compromise",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1195.001     Compromise Hardware Supply Chain"
+            },
+            {
+              "sub_techniques_name": "T1195.002     Compromise Software Dependencies and Development Tools"
+            },
+            {
+              "sub_techniques_name": "T1195.003     Compromise Software Supply Chain"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1199         Trusted Relationship",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1078        Valid Accounts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1078.004     Cloud Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.001     Default Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.002     Domain Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.003     Local Accounts"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1699         Wi-Fi Networks",
+          "sub_techniques": []
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0002- Execution",
+      "techniques": [
+        {
+          "techniques_name": "T1651         Cloud Administration Command",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1059        Command and Scripting Interpreter",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1059.002     AppleScript"
+            },
+            {
+              "sub_techniques_name": "T1059.008     AutoHotKey & AutoIT"
+            },
+            {
+              "sub_techniques_name": "T1059.007     Cloud API"
+            },
+            {
+              "sub_techniques_name": "T1059.012     Hypervisor CLI"
+            },
+            {
+              "sub_techniques_name": "T1059.007     JavaScript"
+            },
+            {
+              "sub_techniques_name": "T1059.006     Network Device CLI"
+            },
+            {
+              "sub_techniques_name": "T1059.001     PowerShell"
+            },
+            {
+              "sub_techniques_name": "T1059.006     Python"
+            },
+            {
+              "sub_techniques_name": "T1059.004     Unix Shell"
+            },
+            {
+              "sub_techniques_name": "T1059.005     Visual Basic"
+            },
+            {
+              "sub_techniques_name": "T1059.003     Windows Command Shell"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1609 Container Administration Command",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1610 Deploy Container",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1203 Exploitation for Client Execution",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1674 Input Injection",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1559 Inter-Process Communication",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1559.001     Component Object Model"
+            },
+            {
+              "sub_techniques_name": "T1559.002     Dynamic Data Exchange"
+            },
+            {
+              "sub_techniques_name": "T1559.003     XPC Services"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1106 Native API",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1053 Scheduled Task/Job",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1053.002     At"
+            },
+            {
+              "sub_techniques_name": "T1053.007     Container Orchestration Job"
+            },
+            {
+              "sub_techniques_name": "T1053.003     Cron"
+            },
+            {
+              "sub_techniques_name": "T1053.005     Scheduled Task"
+            },
+            {
+              "sub_techniques_name": "T1053.006     Systemd Timers"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1648 Serverless Execution",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1129 Shared Modules",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1072 Software Deployment Tools",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1569 System Services",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1569.001     Launchctl"
+            },
+            {
+              "sub_techniques_name": "T1569.002     Service Execution"
+            },
+            {
+              "sub_techniques_name": "T1569.003     Systemctl"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1204 User Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1204.003     Malicious Copy and Paste"
+            },
+            {
+              "sub_techniques_name": "T1204.002     Malicious File"
+            },
+            {
+              "sub_techniques_name": "T1204.005     Malicious Image"
+            },
+            {
+              "sub_techniques_name": "T1204.001     Malicious Link"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1047 Windows Management Instrumentation",
+          "sub_techniques": []
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0003- Persistence",
+      "techniques": [
+        {
+          "techniques_name": "T1098 Account Manipulation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1098.005     Additional Cloud Credentials"
+            },
+            {
+              "sub_techniques_name": "T1098.006     Additional Cloud Roles"
+            },
+            {
+              "sub_techniques_name": "T1098.007     Additional Container Cluster Roles"
+            },
+            {
+              "sub_techniques_name": "T1098.003     Additional Email Delegate Permissions"
+            },
+            {
+              "sub_techniques_name": "T1098.001     Additional Local or Domain Groups"
+            },
+            {
+              "sub_techniques_name": "T1098.004     Device Registration"
+            },
+            {
+              "sub_techniques_name": "T1098.002     SSH Authorized Keys"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1197         BITS Jobs",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1547  Boot or Logon Autostart Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1547.014     Active Setup"
+            },
+            {
+              "sub_techniques_name": "T1547.002     Authentication Package"
+            },
+            {
+              "sub_techniques_name": "T1547.006     Kernel Modules and Extensions"
+            },
+            {
+              "sub_techniques_name": "T1547.008     LSASS Driver"
+            },
+            {
+              "sub_techniques_name": "T1547.015     Login Items"
+            },
+            {
+              "sub_techniques_name": "T1547.010     Port Monitors"
+            },
+            {
+              "sub_techniques_name": "T1547.009     Print Processors"
+            },
+            {
+              "sub_techniques_name": "T1547.016     Re-opened Applications"
+            },
+            {
+              "sub_techniques_name": "T1547.001     Registry Run Keys / Startup Folder"
+            },
+            {
+              "sub_techniques_name": "T1547.018     Security Support Provider"
+            },
+            {
+              "sub_techniques_name": "T1547.009     Shortcut Modification *(Shares ID with Print Processors)*"
+            },
+            {
+              "sub_techniques_name": "T1547.003     Time Providers"
+            },
+            {
+              "sub_techniques_name": "T1547.011     Winlogon Helper DLL"
+            },
+            {
+              "sub_techniques_name": "T1547.013     XDG Autostart Entries"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1037 Boot or Logon Initialization Scripts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1037.001     Login Hook"
+            },
+            {
+              "sub_techniques_name": "T1037.002     Logon Script (Windows)"
+            },
+            {
+              "sub_techniques_name": "T1037.003     Network Logon Script"
+            },
+            {
+              "sub_techniques_name": "T1037.004     RC Scripts"
+            },
+            {
+              "sub_techniques_name": "T1037.005     Startup Items"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1671 Cloud Application Integration",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1554  Compromise Host Software Binary",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1136  Create Account",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1136.003     Cloud Account"
+            },
+            {
+              "sub_techniques_name": "T1136.002     Domain Account"
+            },
+            {
+              "sub_techniques_name": "T1136.001     Local Account"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1543  Create or Modify System Process",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1543.007     Container Service"
+            },
+            {
+              "sub_techniques_name": "T1543.001     Launch Agent"
+            },
+            {
+              "sub_techniques_name": "T1543.002     Launch Daemon"
+            },
+            {
+              "sub_techniques_name": "T1543.004     Systemd Service"
+            },
+            {
+              "sub_techniques_name": "T1543.003     Windows Service"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1546   Event Triggered Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1546.008     Accessibility Features"
+            },
+            {
+              "sub_techniques_name": "T1546.001     AppCert DLLs"
+            },
+            {
+              "sub_techniques_name": "T1546.002     AppInit DLLs"
+            },
+            {
+              "sub_techniques_name": "T1546.010     Application Shimming"
+            },
+            {
+              "sub_techniques_name": "T1546.014     Change Default File Association"
+            },
+            {
+              "sub_techniques_name": "T1546.015     Component Object Model Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1546.013     Emond"
+            },
+            {
+              "sub_techniques_name": "T1546.009     Image File Execution Options Injection"
+            },
+            {
+              "sub_techniques_name": "T1546.016     Installer Packages"
+            },
+            {
+              "sub_techniques_name": "T1546.006     LC_LOAD_DYLIB Addition"
+            },
+            {
+              "sub_techniques_name": "T1546.007     Netsh Helper DLL"
+            },
+            {
+              "sub_techniques_name": "T1546.013     PowerShell Profile *(duplicate Emond ID; adjust if needed)*"
+            },
+            {
+              "sub_techniques_name": "T1546.002     Screensaver *(duplicate AppInit DLLs ID)*"
+            },
+            {
+              "sub_techniques_name": "T1546.005     Trap"
+            },
+            {
+              "sub_techniques_name": "T1546.011     Udev Rules"
+            },
+            {
+              "sub_techniques_name": "T1546.004     Unix Shell Configuration Modification"
+            },
+            {
+              "sub_techniques_name": "T1546.003     WMI Event Subscription"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1652  Exclusive Control",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1133  External Remote Services",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1574 Hijack Execution Flow",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1574.014     AppDomainManager"
+            },
+            {
+              "sub_techniques_name": "T1574.012     COR_PROFILER"
+            },
+            {
+              "sub_techniques_name": "T1574.002     DLL Search Order Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.004     Dylib Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.006     Dynamic Linker Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.005     Executable Installer File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.010     KernelCallbackTable"
+            },
+            {
+              "sub_techniques_name": "T1574.009     PATH Environment Variable Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.001     Search Order Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.011     Unquoted Path"
+            },
+            {
+              "sub_techniques_name": "T1574.007     Services File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.008     Services Registry Permissions Weakness"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1525  Implant Internal Image",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1156 Modify Authentication Process",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1556.007     Conditional Access Policies"
+            },
+            {
+              "sub_techniques_name": "T1556.006     Domain Controller Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.005     Hybrid Identity"
+            },
+            {
+              "sub_techniques_name": "T1556.008     Multi-Factor Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.009     Network Device Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.010     Network Provider DLL"
+            },
+            {
+              "sub_techniques_name": "T1556.002     Password Filter DLL"
+            },
+            {
+              "sub_techniques_name": "T1556.003     Pluggable Authentication Modules"
+            },
+            {
+              "sub_techniques_name": "T1556.004     Reversible Encryption"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1112 Modify Registry",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1137 Office Application Startup",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1137.006     Add-ins"
+            },
+            {
+              "sub_techniques_name": "T1137.001     Office Template Macros"
+            },
+            {
+              "sub_techniques_name": "T1137.002     Office Test"
+            },
+            {
+              "sub_techniques_name": "T1137.003     Outlook Forms"
+            },
+            {
+              "sub_techniques_name": "T1137.004     Outlook Home Page"
+            },
+            {
+              "sub_techniques_name": "T1137.005     Outlook Rules"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1628 Power Settings",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1542 Pre-OS Boot",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1542.003     Bootkit"
+            },
+            {
+              "sub_techniques_name": "T1542.001     Component Firmware"
+            },
+            {
+              "sub_techniques_name": "T1542.004     ROMMONkit"
+            },
+            {
+              "sub_techniques_name": "T1542.002     System Firmware"
+            },
+            {
+              "sub_techniques_name": "T1542.005     TFTP Boot"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T0153 Scheduled Task/Job",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1053.001     At"
+            },
+            {
+              "sub_techniques_name": "T1053.007     Container Orchestration Job"
+            },
+            {
+              "sub_techniques_name": "T1053.003     Cron"
+            },
+            {
+              "sub_techniques_name": "T1053.005     Scheduled Task"
+            },
+            {
+              "sub_techniques_name": "T1053.006     Systemd Timers"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1505 Server Software Component",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1505.004     IIS Components"
+            },
+            {
+              "sub_techniques_name": "T1505.001     SQL Stored Procedures"
+            },
+            {
+              "sub_techniques_name": "T1505.002     Terminal Services DLL"
+            },
+            {
+              "sub_techniques_name": "T1505.005     Transport Agent"
+            },
+            {
+              "sub_techniques_name": "T1505.003     Web Shell"
+            },
+            {
+              "sub_techniques_name": "T1505.006     vSphere Installation Bundles"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1176 Software Extensions",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1506.001     Browser Extensions"
+            },
+            {
+              "sub_techniques_name": "T1506.002     IDE Extensions"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1205 Traffic Signaling",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1205.001     Port Knocking"
+            },
+            {
+              "sub_techniques_name": "T1205.002     Socket Filters"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1078 Valid Accounts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1078.004     Cloud Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.001     Default Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.002     Domain Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.003     Local Accounts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0004 Privilege Escalation",
+      "techniques": [
+        {
+          "techniques_name": "T1548 Abuse Elevation Control Mechanism",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1548.002     Bypass User Account Control"
+            },
+            {
+              "sub_techniques_name": "T1548.003     Elevated Execution with Prompt"
+            },
+            {
+              "sub_techniques_name": "T1548.001     Setuid and Setgid"
+            },
+            {
+              "sub_techniques_name": "T1548.004     Sudo and Sudo Caching"
+            },
+            {
+              "sub_techniques_name": "T1548.005     TCC Manipulation"
+            },
+            {
+              "sub_techniques_name": "T1548.006     Temporary Elevated Cloud Access"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1334 Access Token Manipulation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1134.002     Create Process with Token"
+            },
+            {
+              "sub_techniques_name": "T1134.003     Make and Impersonate Token"
+            },
+            {
+              "sub_techniques_name": "T1134.004     Parent PID Spoofing"
+            },
+            {
+              "sub_techniques_name": "T1134.005     SID-History Injection"
+            },
+            {
+              "sub_techniques_name": "T1134.001     Token Impersonation/Theft"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1098 Account Manipulation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1098.001     Additional Cloud Credentials"
+            },
+            {
+              "sub_techniques_name": "T1098.002     Additional Cloud Roles"
+            },
+            {
+              "sub_techniques_name": "T1098.003     Additional Container Cluster Roles"
+            },
+            {
+              "sub_techniques_name": "T1098.004     Additional Email Delegate Permissions"
+            },
+            {
+              "sub_techniques_name": "T1098.005     Additional Local or Domain Groups"
+            },
+            {
+              "sub_techniques_name": "T1098.006     Device Registration"
+            },
+            {
+              "sub_techniques_name": "T1098.007     SSH Authorized Keys"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1547 Boot or Logon Autostart Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1547.014     Active Setup"
+            },
+            {
+              "sub_techniques_name": "T1547.002     Authentication Package"
+            },
+            {
+              "sub_techniques_name": "T1547.006     Kernel Modules and Extensions"
+            },
+            {
+              "sub_techniques_name": "T1547.008     LSASS Driver"
+            },
+            {
+              "sub_techniques_name": "T1547.015     Login Items"
+            },
+            {
+              "sub_techniques_name": "T1547.010     Port Monitors"
+            },
+            {
+              "sub_techniques_name": "T1547.012     Print Processors"
+            },
+            {
+              "sub_techniques_name": "T1547.013     Re-opened Applications"
+            },
+            {
+              "sub_techniques_name": "T1547.001     Registry Run Keys / Startup Folder"
+            },
+            {
+              "sub_techniques_name": "T1547.018     Security Support Provider"
+            },
+            {
+              "sub_techniques_name": "T1547.009     Shortcut Modification"
+            },
+            {
+              "sub_techniques_name": "T1547.011     Time Providers"
+            },
+            {
+              "sub_techniques_name": "T1547.004     Winlogon Helper DLL"
+            },
+            {
+              "sub_techniques_name": "T1547.019     XDG Autostart Entries"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1047 Boot or Logon Initialization Scripts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1037.001     Login Hook"
+            },
+            {
+              "sub_techniques_name": "T1037.002     Logon Script (Windows)"
+            },
+            {
+              "sub_techniques_name": "T1037.003     Network Logon Script"
+            },
+            {
+              "sub_techniques_name": "T1037.004     RC Scripts"
+            },
+            {
+              "sub_techniques_name": "T1037.005     Startup Items"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1543 Create or Modify System Process",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1543.007     Container Service"
+            },
+            {
+              "sub_techniques_name": "T1543.001     Launch Agent"
+            },
+            {
+              "sub_techniques_name": "T1543.002     Launch Daemon"
+            },
+            {
+              "sub_techniques_name": "T1543.004     Systemd Service"
+            },
+            {
+              "sub_techniques_name": "T1543.003     Windows Service"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1484 Domain or Tenant Policy Modification",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1484.001     Group Policy Modification"
+            },
+            {
+              "sub_techniques_name": "T1484.002     Trust Modification"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1611 Escape to Host",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1546 Event Triggered Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1546.008     Accessibility Features"
+            },
+            {
+              "sub_techniques_name": "T1546.009     AppCert DLLs"
+            },
+            {
+              "sub_techniques_name": "T1546.010     AppInit DLLs"
+            },
+            {
+              "sub_techniques_name": "T1546.011     Application Shimming"
+            },
+            {
+              "sub_techniques_name": "T1546.001     Change Default File Association"
+            },
+            {
+              "sub_techniques_name": "T1546.015     Component Object Model Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1546.012     Emond"
+            },
+            {
+              "sub_techniques_name": "T1546.002     Image File Execution Options Injection"
+            },
+            {
+              "sub_techniques_name": "T1546.016     Installer Packages"
+            },
+            {
+              "sub_techniques_name": "T1546.006     LC_LOAD_DYLIB Addition"
+            },
+            {
+              "sub_techniques_name": "T1546.007     Netsh Helper DLL"
+            },
+            {
+              "sub_techniques_name": "T1546.013     PowerShell Profile"
+            },
+            {
+              "sub_techniques_name": "T1546.014     Screensaver"
+            },
+            {
+              "sub_techniques_name": "T1546.005     Trap"
+            },
+            {
+              "sub_techniques_name": "T1546.017     Udev Rules"
+            },
+            {
+              "sub_techniques_name": "T1546.004     Unix Shell Configuration Modification"
+            },
+            {
+              "sub_techniques_name": "T1546.003     Windows Management Instrumentation Event Subscription"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1068         Exploitation for Privilege Escalation",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1574 Hijack Execution Flow",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1574.001     AppDomainManager"
+            },
+            {
+              "sub_techniques_name": "T1574.002     COR_PROFILER"
+            },
+            {
+              "sub_techniques_name": "T1574.002     DLL"
+            },
+            {
+              "sub_techniques_name": "T1574.004     Dylib Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.005     Dynamic Linker Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.009     Executable Installer File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.010     KernelCallbackTable"
+            },
+            {
+              "sub_techniques_name": "T1574.011     Path Interception by PATH Environment Variable"
+            },
+            {
+              "sub_techniques_name": "T1574.008     Path Interception by Search Order Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.007     Path Interception by Unquoted Path"
+            },
+            {
+              "sub_techniques_name": "T1574.012     Services File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.013     Services Registry Permissions Weakness"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1055 Process Injection",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1055.004     Asynchronous Procedure Call"
+            },
+            {
+              "sub_techniques_name": "T1055.005     Dynamic-link Library Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.011     Extra Window Memory Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.012     ListPlanting"
+            },
+            {
+              "sub_techniques_name": "T1055.002     Portable Executable Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.009     Proc Memory"
+            },
+            {
+              "sub_techniques_name": "T1055.013     Process Doppelgänging"
+            },
+            {
+              "sub_techniques_name": "T1055.010     Process Hollowing"
+            },
+            {
+              "sub_techniques_name": "T1055.008     Ptrace System Calls"
+            },
+            {
+              "sub_techniques_name": "T1055.001     Thread Execution Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1055.007     Thread Local Storage"
+            },
+            {
+              "sub_techniques_name": "T1055.014     VDSO Hijacking"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1053 Scheduled Task/Job",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1053.001     At"
+            },
+            {
+              "sub_techniques_name": "T1053.007     Container Orchestration Job"
+            },
+            {
+              "sub_techniques_name": "T1053.003     Cron"
+            },
+            {
+              "sub_techniques_name": "T1053.005     Scheduled Task"
+            },
+            {
+              "sub_techniques_name": "T1053.006     Systemd Timers"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1053 Valid Accounts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1078.004     Cloud Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.001     Default Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.002     Domain Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.003     Local Accounts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "Defense Evasion",
+      "techniques": [
+        {
+          "techniques_name": "T1548 Abuse Elevation Control Mechanism",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1548.002 Bypass User Account Control"
+            },
+            {
+              "sub_techniques_name": "T1548.004 Elevated Execution with Prompt"
+            },
+            {
+              "sub_techniques_name": "T1548.001 Setuid and Setgid"
+            },
+            {
+              "sub_techniques_name": "T1548.003 Sudo and Sudo Caching"
+            },
+            {
+              "sub_techniques_name": "T1548 (No specific sub-technique) TCC Manipulation"
+            },
+            {
+              "sub_techniques_name": "T1548 (No specific sub-technique) Temporary Elevated Cloud Access"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1134 Access Token Manipulation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1134.001 Create Process with Token"
+            },
+            {
+              "sub_techniques_name": "T1134.002 Make and Impersonate Token"
+            },
+            {
+              "sub_techniques_name": "T1134.003 Parent PID Spoofing"
+            },
+            {
+              "sub_techniques_name": "T1134.004 SID-History Injection"
+            },
+            {
+              "sub_techniques_name": "T1134.005 Token Impersonation/Theft"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1197 BITS Jobs",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1612 Build Image on Host",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1622 Debugger Evasion",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1140 Deobfuscate/Decode Files or Information",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1610 Deploy Container",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1006 Direct Volume Access",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1484 Domain or Tenant Policy Modification",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1484.001 Group Policy Modification"
+            },
+            {
+              "sub_techniques_name": "T1484.002 Trust Modification"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1585 Email Spoofing",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1480 Execution Guardrails",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1480.001 Environmental Keying"
+            },
+            {
+              "sub_techniques_name": "T1480.002 Mutual Exclusion"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1211 Exploitation for Defense Evasion",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1222 File and Directory Permissions Modification",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1222.001 Linux and Mac File and Directory Permissions Modification"
+            },
+            {
+              "sub_techniques_name": "T1222.002 Windows File and Directory Permissions Modification"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1134 Impersonation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1564.001 Hidden Files and Directories"
+            },
+            {
+              "sub_techniques_name": "T1564.002 Hidden Users"
+            },
+            {
+              "sub_techniques_name": "T1564.003 Hidden Window"
+            },
+            {
+              "sub_techniques_name": "T1564.004 NTFS File Attributes"
+            },
+            {
+              "sub_techniques_name": "T1564.005 Hidden File System"
+            },
+            {
+              "sub_techniques_name": "T1564.006 Run Virtual Instance"
+            },
+            {
+              "sub_techniques_name": "T1564.007 VBA Stomping"
+            },
+            {
+              "sub_techniques_name": "T1564.008 Email Hiding Rules"
+            },
+            {
+              "sub_techniques_name": "T1564.009 Extended Attributes"
+            },
+            {
+              "sub_techniques_name": "T1564.010 File/Path Exclusions"
+            },
+            {
+              "sub_techniques_name": "T1564.011 Ignore Process Interrupts"
+            },
+            {
+              "sub_techniques_name": "T1564.012 Resource Forking"
+            },
+            {
+              "sub_techniques_name": "T1564.013 Bind Mounts"
+            },
+            {
+              "sub_techniques_name": "T1564.014 Process Argument Spoofing"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1574 Hijack Execution Flow",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1574.001 DLL Search Order Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.002 DLL Side-Loading"
+            },
+            {
+              "sub_techniques_name": "T1574.004 Dylib Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.005 Executable Installer File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.006 Path Interception by Unquoted Path"
+            },
+            {
+              "sub_techniques_name": "T1574.007 Path Interception by Search Order Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1574.008 Path Interception by PATH Environment Variable"
+            },
+            {
+              "sub_techniques_name": "T1574.009 AppDomainManager"
+            },
+            {
+              "sub_techniques_name": "T1574.010 COR_PROFILER"
+            },
+            {
+              "sub_techniques_name": "T1574.011 KernelCallbackTable"
+            },
+            {
+              "sub_techniques_name": "T1574.012 Services File Permissions Weakness"
+            },
+            {
+              "sub_techniques_name": "T1574.013 Services Registry Permissions Weakness"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1562 Impair Defenses",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1562.001 Disable or Modify Tools"
+            },
+            {
+              "sub_techniques_name": "T1562.002 Disable Windows Event Logging"
+            },
+            {
+              "sub_techniques_name": "T1562.003 Impair Command History Logging"
+            },
+            {
+              "sub_techniques_name": "T1562.004 Disable or Modify System Firewall"
+            },
+            {
+              "sub_techniques_name": "T1562.005 Disable or Modify Linux Audit System"
+            },
+            {
+              "sub_techniques_name": "T1562.006 Indicator Blocking"
+            },
+            {
+              "sub_techniques_name": "T1562.007 Disable or Modify Cloud Logs"
+            },
+            {
+              "sub_techniques_name": "T1562.008 Disable or Modify Cloud Firewall"
+            },
+            {
+              "sub_techniques_name": "T1562.009 Safe Mode Boot"
+            },
+            {
+              "sub_techniques_name": "T1562.010 Downgrade Attack"
+            },
+            {
+              "sub_techniques_name": "T1562.011 Spoof Security Alerting"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1134 Impersonation",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1070 Indicator Removal",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1070.001 Clear Windows Event Logs"
+            },
+            {
+              "sub_techniques_name": "T1070.002 Clear Linux or Mac System Logs"
+            },
+            {
+              "sub_techniques_name": "T1070.003 Clear Command History"
+            },
+            {
+              "sub_techniques_name": "T1070.004 File Deletion"
+            },
+            {
+              "sub_techniques_name": "T1070.005 Network Share Connection Removal"
+            },
+            {
+              "sub_techniques_name": "T1070.006 Timestomp"
+            },
+            {
+              "sub_techniques_name": "T1070.007 Clear Persistence"
+            },
+            {
+              "sub_techniques_name": "T1070.008 Clear Mailbox Data"
+            },
+            {
+              "sub_techniques_name": "T1070.009 Clear Network Connection History and Configurations"
+            },
+            {
+              "sub_techniques_name": "Timestomp"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1202 Indirect Command Execution",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1036 Masquerading",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1036.001 Invalid Code Signature"
+            },
+            {
+              "sub_techniques_name": "T1036.002 Right-to-Left Override"
+            },
+            {
+              "sub_techniques_name": "T1036.003 Masquerade Task or Service"
+            },
+            {
+              "sub_techniques_name": "T1036.004 Masquerade File Type"
+            },
+            {
+              "sub_techniques_name": "T1036.005 Match Legitimate Name or Location"
+            },
+            {
+              "sub_techniques_name": "T1036.006 Space After Filename"
+            },
+            {
+              "sub_techniques_name": "T1036.007 Double File Extension"
+            },
+            {
+              "sub_techniques_name": "T1036.008 Rename Legitimate Utilities"
+            },
+            {
+              "sub_techniques_name": "T1036.009 Overwrite Process Arguments"
+            },
+            {
+              "sub_techniques_name": "T1036.010 Masquerade Account Name"
+            },
+            {
+              "sub_techniques_name": "T1036.011 Break Process Trees"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1556 Modify Authentication Process",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1556.001 Domain Controller Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.002 Password Filter DLL"
+            },
+            {
+              "sub_techniques_name": "T1556.003 Pluggable Authentication Modules"
+            },
+            {
+              "sub_techniques_name": "T1556.004 Network Device Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.005 Reversible Encryption"
+            },
+            {
+              "sub_techniques_name": "T1556.006 Multi-Factor Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.007 Hybrid Identity"
+            },
+            {
+              "sub_techniques_name": "T1556.008 Conditional Access Policies"
+            },
+            {
+              "sub_techniques_name": "T1556.009 Network Provider DLL"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1578 Modify Cloud Compute Infrastructure",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1578.001 Create Snapshot"
+            },
+            {
+              "sub_techniques_name": "T1578.002 Create Cloud Instance"
+            },
+            {
+              "sub_techniques_name": "T1578.003 Delete Cloud Instance"
+            },
+            {
+              "sub_techniques_name": "T1578.004 Revert Cloud Instance"
+            },
+            {
+              "sub_techniques_name": "T1578.005 Modify Cloud Compute Configurations"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1641 Modify Cloud Resource Hierarchy",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1112 Modify Registry",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1601 Modify System Image",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1601.001 Patch System Image"
+            },
+            {
+              "sub_techniques_name": "T1601.002 Downgrade System Image"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1599 Network Boundary Bridging",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1599.001 Network Address Translation Traversal"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1027 Obfuscated Files or Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1027.001 Binary Padding"
+            },
+            {
+              "sub_techniques_name": "T1027.002 Software Packing"
+            },
+            {
+              "sub_techniques_name": "T1027.003 Steganography"
+            },
+            {
+              "sub_techniques_name": "T1027.004 Compile After Delivery"
+            },
+            {
+              "sub_techniques_name": "T1027.005 Indicator Removal from Tools"
+            },
+            {
+              "sub_techniques_name": "T1027.006 HTML Smuggling"
+            },
+            {
+              "sub_techniques_name": "T1027.007 Dynamic API Resolution"
+            },
+            {
+              "sub_techniques_name": "T1027.008 Stripped Payloads"
+            },
+            {
+              "sub_techniques_name": "T1027.009 Embedded Payloads"
+            },
+            {
+              "sub_techniques_name": "T1027.010 Junk Code Insertion"
+            },
+            {
+              "sub_techniques_name": "T1027.011 Compression"
+            },
+            {
+              "sub_techniques_name": "T1027.012 Encryption/Encoding"
+            },
+            {
+              "sub_techniques_name": "T1027.013 Fileless Storage"
+            },
+            {
+              "sub_techniques_name": "T1027.014 Polymorphic Code"
+            },
+            {
+              "sub_techniques_name": "T1027.015 LNK Icon Smuggling"
+            },
+            {
+              "sub_techniques_name": "T1027.016 SVG Smuggling"
+            },
+            {
+              "sub_techniques_name": "T1027.017 Command Obfuscation"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1647 Plist File Modification",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1542 Pre-OS Boot",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1542.001 System Firmware"
+            },
+            {
+              "sub_techniques_name": "T1542.002 Component Firmware"
+            },
+            {
+              "sub_techniques_name": "T1542.003 ROMMONkit"
+            },
+            {
+              "sub_techniques_name": "T1542.004 Bootkit"
+            },
+            {
+              "sub_techniques_name": "T1542.005 TFTP Boot"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1055 Process Injection",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1055.001 Dynamic-link Library Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.002 Portable Executable Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.003 Thread Execution Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1055.004 Asynchronous Procedure Call"
+            },
+            {
+              "sub_techniques_name": "T1055.005 Thread Local Storage"
+            },
+            {
+              "sub_techniques_name": "T1055.006 Ptrace System Calls"
+            },
+            {
+              "sub_techniques_name": "T1055.007 Extra Window Memory Injection"
+            },
+            {
+              "sub_techniques_name": "T1055.008 Process Hollowing"
+            },
+            {
+              "sub_techniques_name": "T1055.009 Proc Memory"
+            },
+            {
+              "sub_techniques_name": "T1055.010 VDSO Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1055.011 ListPlanting"
+            },
+            {
+              "sub_techniques_name": "T1055.012 Process Doppelgänging"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1620 Reflective Code Loading",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1207 Rogue Domain Controller",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1014 Rootkit",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1553- Subvert Trust Controls",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1553.001 Gatekeeper Bypass"
+            },
+            {
+              "sub_techniques_name": "T1553.002 Code Signing"
+            },
+            {
+              "sub_techniques_name": "T1553.003 SIP and Trust Provider Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1553.004 Install Root Certificate"
+            },
+            {
+              "sub_techniques_name": "T1553.005 Mark-of-the-Web Bypass"
+            },
+            {
+              "sub_techniques_name": "T1553.006 Code Signing Policy Modification"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1218-System Binary Proxy Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1218.003 CMSTP"
+            },
+            {
+              "sub_techniques_name": "T1218.001 Compiled HTML File"
+            },
+            {
+              "sub_techniques_name": "T1218.002 Control Panel Items"
+            },
+            {
+              "sub_techniques_name": "T1218.015 Electron Applications"
+            },
+            {
+              "sub_techniques_name": "T1218.004 InstallUtil"
+            },
+            {
+              "sub_techniques_name": "T1218.014 MMC"
+            },
+            {
+              "sub_techniques_name": "T1218.013 Mavinject"
+            },
+            {
+              "sub_techniques_name": "T1218.005 Mshta"
+            },
+            {
+              "sub_techniques_name": "T1218.007 Msiexec"
+            },
+            {
+              "sub_techniques_name": "T1218.008 Odbcconf"
+            },
+            {
+              "sub_techniques_name": "T1218.009 Regsvcs/Regasm"
+            },
+            {
+              "sub_techniques_name": "T1218.010 Regsvr32"
+            },
+            {
+              "sub_techniques_name": "T1218.011 Rundll32"
+            },
+            {
+              "sub_techniques_name": "T1218.012 Verclsid"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1605 – System Script Proxy Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1605.001 PubPrn"
+            },
+            {
+              "sub_techniques_name": "T1605.002 SyncAppvPublishingServer"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1221 Template Injection",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1205 – Traffic Signaling",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1205.001 Port Knocking"
+            },
+            {
+              "sub_techniques_name": "T1205.002 Socket Filters"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1127 – Trusted Developer Utilities Proxy Execution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1127.002 ClickOnce"
+            },
+            {
+              "sub_techniques_name": "T1127.003 JamPlus"
+            },
+            {
+              "sub_techniques_name": "T1127.001 MSBuild"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1535 – Unused/Unsupported Cloud Regions",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1550 – Use Alternate Authentication Material",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1550.001 Application Access Token"
+            },
+            {
+              "sub_techniques_name": "T1550.002 Pass the Hash"
+            },
+            {
+              "sub_techniques_name": "T1550.003 Pass the Ticket"
+            },
+            {
+              "sub_techniques_name": "T1550.004 Web Session Cookie"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1078 – Valid Accounts",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1078.004 Cloud Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.001 Default Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.002 Domain Accounts"
+            },
+            {
+              "sub_techniques_name": "T1078.003 Local Accounts"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1497 – Virtualization/Sandbox Evasion",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1497.001 System Checks"
+            },
+            {
+              "sub_techniques_name": "T1497.003 Time Based Evasion"
+            },
+            {
+              "sub_techniques_name": "T1497.002 User Activity Based Checks"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1600 – Weaken Encryption",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1600.001 Disable Crypto Hardware"
+            },
+            {
+              "sub_techniques_name": "T1600.002 Reduce Key Space"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1220 – XSL Script Processing",
+          "sub_techniques": []
+        }
+      ]
+    },
+    {
+      "tactics_name": "Credential Access",
+      "techniques": [
+        {
+          "techniques_name": "T1557 Adversary-in-the-Middle",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1557.001 ARP Cache Poisoning"
+            },
+            {
+              "sub_techniques_name": "T1557.002 DHCP Spoofing"
+            },
+            {
+              "sub_techniques_name": "T1557.003 Evil Twin"
+            },
+            {
+              "sub_techniques_name": "T1557.004 LLMNR/NBT-NS Poisoning and SMB Relay"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1110 Brute Force",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1110.001 Credential Stuffing"
+            },
+            {
+              "sub_techniques_name": "T1110.002 Password Cracking"
+            },
+            {
+              "sub_techniques_name": "T1110.003 Password Guessing"
+            },
+            {
+              "sub_techniques_name": "T1110.004 Password Spraying"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1555 Credentials from Password Stores",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1555.001 Credentials from Web Browsers"
+            },
+            {
+              "sub_techniques_name": "T1555.002 Keychain"
+            },
+            {
+              "sub_techniques_name": "T1555.003 Securityd Memory"
+            },
+            {
+              "sub_techniques_name": "T1555.004 Windows Credential Manager"
+            },
+            {
+              "sub_techniques_name": "T1555.005 Password Managers"
+            },
+            {
+              "sub_techniques_name": "T1555.006 Cloud Secrets Management Stores"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1212 Exploitation for Credential Access",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1187 Forced Authentication",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T 1606 Forge Web Credentials",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1606.001 SAML Tokens"
+            },
+            {
+              "sub_techniques_name": "T1606.002 Web Cookies"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1056 Input Capture",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1056.001 GUI Input Capture"
+            },
+            {
+              "sub_techniques_name": "T1056.002 Keylogging"
+            },
+            {
+              "sub_techniques_name": "T1056.003 Credential API Hooking"
+            },
+            {
+              "sub_techniques_name": "T1056.004 Web Portal Capture"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1556 Modify Authentication Process",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1556.001 Domain Controller Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.002 Password Filter DLL"
+            },
+            {
+              "sub_techniques_name": "T1556.003 Pluggable Authentication Modules"
+            },
+            {
+              "sub_techniques_name": "T1556.004 Network Device Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.005 Reversible Encryption"
+            },
+            {
+              "sub_techniques_name": "T1556.006 Multi-Factor Authentication"
+            },
+            {
+              "sub_techniques_name": "T1556.007 Hybrid Identity"
+            },
+            {
+              "sub_techniques_name": "T1556.008 Conditional Access Policies"
+            },
+            {
+              "sub_techniques_name": "T1556.009 Network Provider DLL"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1621 Multi-Factor Authentication Interception",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1622 Multi-Factor Authentication Request Generation",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1040 Network Sniffing",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "OS Credential Dumping",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1003.006 /etc/passwd and /etc/shadow"
+            },
+            {
+              "sub_techniques_name": "T1003.004 Cached Domain Credentials"
+            },
+            {
+              "sub_techniques_name": "T1003.005 DCSync"
+            },
+            {
+              "sub_techniques_name": "T1003.008 LSA Secrets"
+            },
+            {
+              "sub_techniques_name": "T1003.001 LSASS Memory"
+            },
+            {
+              "sub_techniques_name": "T1003.003 NTDS"
+            },
+            {
+              "sub_techniques_name": "T1003.007 Proc Filesystem"
+            },
+            {
+              "sub_techniques_name": "T1003.002 Security Account Manager"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1554 Steal Application Access Token",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1528 Steal Application Access Token",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1530 Steal Web Session Cookie",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1558 Steal or Forge Kerberos Tickets",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1558.001 Kerberoasting"
+            },
+            {
+              "sub_techniques_name": "T1558.003 AS-REP Roasting"
+            },
+            {
+              "sub_techniques_name": "T1558.002 Ccache Files"
+            },
+            {
+              "sub_techniques_name": "T1558.004 Golden Ticket"
+            },
+            {
+              "sub_techniques_name": "T1558.005 Silver Ticket"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1552 Unsecured Credentials",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1552.001 Credentials In Files"
+            },
+            {
+              "sub_techniques_name": "T1552.002 Credentials in Registry"
+            },
+            {
+              "sub_techniques_name": "T1552.003 Private Keys"
+            },
+            {
+              "sub_techniques_name": "T1552.004 Group Policy Preferences"
+            },
+            {
+              "sub_techniques_name": "T1552.005 Bash History"
+            },
+            {
+              "sub_techniques_name": "T1552.006 Chat Messages"
+            },
+            {
+              "sub_techniques_name": "T1552.007 Cloud Instance Metadata API"
+            },
+            {
+              "sub_techniques_name": "T1552.008 Container API"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0007 Discovery",
+      "techniques": [
+        {
+          "techniques_name": "T1087 Account Discovery",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1087.001 Cloud Account"
+            },
+            {
+              "sub_techniques_name": "T1087.002 Domain Account"
+            },
+            {
+              "sub_techniques_name": "T1087.003 Email Account"
+            },
+            {
+              "sub_techniques_name": "T1087.004 Local Account"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1010 Application Window Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1217 Browser Information Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1527 Cloud Infrastructure Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1526 Cloud Service Dashboard",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1619 Cloud Service Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1613 Cloud Storage Object Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1622 Container and Resource Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1652 Debugger Evasion",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1542 Device Driver Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1482 Domain Trust Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1083 File and Directory Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1615 Group Policy Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1614 Log Enumeration",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1064 Network Service Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1135 Network Share Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1040 Network Sniffing",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1201 Password Policy Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1120 Peripheral Device Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1069 Permission Groups Discovery",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1069.001 Cloud Groups"
+            },
+            {
+              "sub_techniques_name": "T1069.002 Domain Groups"
+            },
+            {
+              "sub_techniques_name": "T1069.003 Local Groups"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1057 Process Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1012 Query Registry",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1018 Remote System Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1518 Software Discovery",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1518.001 Security Software Discovery"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1082 System Information Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1614 System Location Discovery",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1614.001 System Language Discovery"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1049 System Network Configuration Discovery",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1049.001 Internet Connection Discovery"
+            },
+            {
+              "sub_techniques_name": "T1049.002 Wi-Fi Discovery"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1033 System Network Connections Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1077 System Owner/User Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1007 System Service Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1124 System Time Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1673 Virtual Machine Discovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1497 Virtualization/Sandbox Evasion",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1497.001 System Checks"
+            },
+            {
+              "sub_techniques_name": "T1497.002 Time Based Evasion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0008 Lateral Movement",
+      "techniques": [
+        {
+          "techniques_name": "T1210 Exploitation of Remote Services",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1534 Internal Spearphishing",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1570 Lateral Tool Transfer",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1563 Remote Service Session Hijacking",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1563.001 RDP Hijacking"
+            },
+            {
+              "sub_techniques_name": "T1563.002 SSH Hijacking"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1021 Remote Services",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1021.001 Cloud Services"
+            },
+            {
+              "sub_techniques_name": "T1021.002 Direct Cloud VM Connections"
+            },
+            {
+              "sub_techniques_name": "T1021.003 Distributed Component Object Model"
+            },
+            {
+              "sub_techniques_name": "T1021.004 Remote Desktop Protocol"
+            },
+            {
+              "sub_techniques_name": "T1021.005 SMB/Windows Admin Shares"
+            },
+            {
+              "sub_techniques_name": "T1021.006 SSH"
+            },
+            {
+              "sub_techniques_name": "T1021.007 VNC"
+            },
+            {
+              "sub_techniques_name": "T1021.008 Windows Remote Management"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1091 Replication Through Removable Media",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1072 Software Deployment Tools",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1080 Taint Shared Content",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1550 Use Alternate Authentication Material",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1550.001 Application Access Token"
+            },
+            {
+              "sub_techniques_name": "T1550.002 Pass the Hash"
+            },
+            {
+              "sub_techniques_name": "T1550.003 Pass the Ticket"
+            },
+            {
+              "sub_techniques_name": "T1550.004 Web Session Cookie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0009 Collection",
+      "techniques": [
+        {
+          "techniques_name": "T1557 Adversary-in-the-Middle",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1557.001 ARP Cache Poisoning"
+            },
+            {
+              "sub_techniques_name": "T1557.002 DHCP Spoofing"
+            },
+            {
+              "sub_techniques_name": "T1557.003 Evil Twin"
+            },
+            {
+              "sub_techniques_name": "T1557.004 LLMNR/NBT-NS Poisoning and SMB Relay"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1560 Archive Collected Data",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1560.001 Archive via Custom Method"
+            },
+            {
+              "sub_techniques_name": "T1560.002 Archive via Library"
+            },
+            {
+              "sub_techniques_name": "T1560.003 Archive via Utility"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1123 Audio Capture",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1119 Automated Collection",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1185 Browser Session Hijacking",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1115 Clipboard Data",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1530 Data from Cloud Storage",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1602 Data from Configuration Repository",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1602.001 Network Device Configuration Dump"
+            },
+            {
+              "sub_techniques_name": "T1602.002 SNMP (MIB Dump)"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1213 Data from Information Repositories",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1213.001 Code Repositories"
+            },
+            {
+              "sub_techniques_name": "T1213.002 Confluence"
+            },
+            {
+              "sub_techniques_name": "T1213.003 Customer Relationship Management Software"
+            },
+            {
+              "sub_techniques_name": "T1213.004 Messaging Applications"
+            },
+            {
+              "sub_techniques_name": "T1213.005 Sharepoint"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1005 Data from Local System",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1039 Data from Network Shared Drive",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1025 Data from Removable Media",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1074 Email Collection",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1074.001 Email Forwarding Rule"
+            },
+            {
+              "sub_techniques_name": "T1074.002 Local Email Collection"
+            },
+            {
+              "sub_techniques_name": "T1074.003 Remote Email Collection"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1056 Input Capture",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1056.001 Credential API Hooking"
+            },
+            {
+              "sub_techniques_name": "T1056.002 GUI Input Capture"
+            },
+            {
+              "sub_techniques_name": "T1056.003 Keylogging"
+            },
+            {
+              "sub_techniques_name": "T1056.004 Web Portal Capture"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1113 Screen Capture",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1125 Video Capture",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "T1074 Data Staged",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1074.001 Local Data Staging"
+            },
+            {
+              "sub_techniques_name": "T1074.002\tRemote Data Staging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0011 Command and Control",
+      "techniques": [
+        {
+          "techniques_name": "Application Layer Protocol",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "DNS"
+            },
+            {
+              "sub_techniques_name": "File Transfer Protocols"
+            },
+            {
+              "sub_techniques_name": "Mail Protocols"
+            },
+            {
+              "sub_techniques_name": "Publish/Subscribe Protocols"
+            },
+            {
+              "sub_techniques_name": "Web Protocols"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Communication Through Removable Media",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Content Injection",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Data Encoding",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Non-Standard Encoding"
+            },
+            {
+              "sub_techniques_name": "Standard Encoding"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Data Obfuscation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Junk Data"
+            },
+            {
+              "sub_techniques_name": "Protocol or Service Impersonation"
+            },
+            {
+              "sub_techniques_name": "Steganography"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Dynamic Resolution",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "DNS Calculation"
+            },
+            {
+              "sub_techniques_name": "Domain Generation Algorithms"
+            },
+            {
+              "sub_techniques_name": "Fast Flux DNS"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Encrypted Channel",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Asymmetric Cryptography"
+            },
+            {
+              "sub_techniques_name": "Symmetric Cryptography"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Fallback Channels",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Hide Infrastructure",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Ingress Tool Transfer",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Multi-Stage Channels",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Non-Application Layer Protocol",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Non-Standard Port",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Protocol Tunneling",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Proxy",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Domain Fronting"
+            },
+            {
+              "sub_techniques_name": "External Proxy"
+            },
+            {
+              "sub_techniques_name": "Internal Proxy"
+            },
+            {
+              "sub_techniques_name": "Multi-hop Proxy"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Remote Access Tools",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "IDE Tunneling"
+            },
+            {
+              "sub_techniques_name": "Remote Access Hardware"
+            },
+            {
+              "sub_techniques_name": "Remote Desktop Software"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Traffic Signaling",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Port Knocking"
+            },
+            {
+              "sub_techniques_name": "Socket Filters"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Web Service",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Bidirectional Communication"
+            },
+            {
+              "sub_techniques_name": "Dead Drop Resolver"
+            },
+            {
+              "sub_techniques_name": "One-Way Communication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0011 Exfiltration",
+      "techniques": [
+        {
+          "techniques_name": "Automated Exfiltration",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Traffic Duplication"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Data Transfer Size Limits",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Exfiltration Over Alternative Protocol",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol"
+            },
+            {
+              "sub_techniques_name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol"
+            },
+            {
+              "sub_techniques_name": "Exfiltration Over Unencrypted Non-C2 Protocol"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Exfiltration Over C2 Channel",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Exfiltration Over Other Network Medium",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Exfiltration Over Bluetooth"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Exfiltration Over Physical Medium",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Exfiltration over USB"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Exfiltration Over Web Service",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Exfiltration Over Webhook"
+            },
+            {
+              "sub_techniques_name": "Exfiltration to Cloud Storage"
+            },
+            {
+              "sub_techniques_name": "Exfiltration to Code Repository"
+            },
+            {
+              "sub_techniques_name": "Exfiltration to Text Storage Sites"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Scheduled Transfer",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Transfer Data to Cloud Account",
+          "sub_techniques": []
+        }
+      ]
+    },
+    {
+      "tactics_name": "TA0040 Impact",
+      "techniques": [
+        {
+          "techniques_name": "Account Access Removal",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Data Destruction",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Lifecycle-Triggered Deletion"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Data Encrypted for Impact",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Data Manipulation",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Runtime Data Manipulation"
+            },
+            {
+              "sub_techniques_name": "Stored Data Manipulation"
+            },
+            {
+              "sub_techniques_name": "Transmitted Data Manipulation"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Defacement",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "External Defacement"
+            },
+            {
+              "sub_techniques_name": "Internal Defacement"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Disk Wipe",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Disk Content Wipe"
+            },
+            {
+              "sub_techniques_name": "Disk Structure Wipe"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Email Bombing",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Endpoint Denial of Service",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Application Exhaustion Flood"
+            },
+            {
+              "sub_techniques_name": "Application or System Exploitation"
+            },
+            {
+              "sub_techniques_name": "OS Exhaustion Flood"
+            },
+            {
+              "sub_techniques_name": "Service Exhaustion Flood"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Financial Theft",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Firmware Corruption",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Inhibit System Recovery",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "Network Denial of Service",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Direct Network Flood"
+            },
+            {
+              "sub_techniques_name": "Reflection Amplification"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Resource Hijacking",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "Bandwidth Hijacking"
+            },
+            {
+              "sub_techniques_name": "Cloud Service Hijacking"
+            },
+            {
+              "sub_techniques_name": "Compute Hijacking"
+            },
+            {
+              "sub_techniques_name": "SMS Pumping"
+            }
+          ]
+        },
+        {
+          "techniques_name": "Service Stop",
+          "sub_techniques": []
+        },
+        {
+          "techniques_name": "System Shutdown/Reboot",
+          "sub_techniques": []
+        }
+      ]
+    },
+    {
+      "tactics_name": "Reconnaissance TA0043",
+      "techniques": [
+        {
+          "techniques_name": "T1595 -Active Scanning",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1595.001- Scanning IP Blocks"
+            },
+            {
+              "sub_techniques_name": "T1595.002- Vulnerability Scanning"
+            },
+            {
+              "sub_techniques_name": "T1595.003- Wordlist Scanning"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1592 -Gather Victim Host Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1592.001 -Client Configurations"
+            },
+            {
+              "sub_techniques_name": "T1592.002- Firmware"
+            },
+            {
+              "sub_techniques_name": "T1592.003-Hardware"
+            },
+            {
+              "sub_techniques_name": "T1592.004- Software"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1589- Gather Victim Identity Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1589.001 - Credentials"
+            },
+            {
+              "sub_techniques_name": "T1589.002- Email Addresses"
+            },
+            {
+              "sub_techniques_name": "T1589.003- Employee Names"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1590- Gather Victim Network Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1590.001- DNS"
+            },
+            {
+              "sub_techniques_name": "T1590.002- Domain Properties"
+            },
+            {
+              "sub_techniques_name": "T1590.003- IP Addresses"
+            },
+            {
+              "sub_techniques_name": "T1590.004- Network Security Appliances"
+            },
+            {
+              "sub_techniques_name": "T1590.005- Network Topology"
+            },
+            {
+              "sub_techniques_name": "T1590.006- Network Trust Dependencies"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1591-Gather Victim Org Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1591.001- Business Relationships"
+            },
+            {
+              "sub_techniques_name": "T1591.002- Determine Physical Locations"
+            },
+            {
+              "sub_techniques_name": "T1591.003- Identify Business Tempo"
+            },
+            {
+              "sub_techniques_name": "T1591.004- Identify Roles"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1598- Phishing for Information",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1591.005 -Spearphishing Attachment"
+            },
+            {
+              "sub_techniques_name": "T1598.001- Spearphishing Link"
+            },
+            {
+              "sub_techniques_name": "T1598.002- Spearphishing Service"
+            },
+            {
+              "sub_techniques_name": "T1598.003-Spearphishing Voice"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1597- Search Closed Sources",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1597.001-Purchase Technical Data"
+            },
+            {
+              "sub_techniques_name": "T1597.002-Threat Intel Vendors"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1596- Search Open Technical Databases",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1597.003- CDNs"
+            },
+            {
+              "sub_techniques_name": "T1596.001-DNS/Passive DNS"
+            },
+            {
+              "sub_techniques_name": "T1596.002-Digital Certificates"
+            },
+            {
+              "sub_techniques_name": "T1596.003-Scan Databases"
+            },
+            {
+              "sub_techniques_name": "T1596.004-WHOIS"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1593- Search Open Websites/Domains",
+          "sub_techniques": [
+            {
+              "sub_techniques_name": "T1593.001-Code Repositories"
+            },
+            {
+              "sub_techniques_name": "T1593.002-Search Engines"
+            },
+            {
+              "sub_techniques_name": "T1593.003- Social Media"
+            }
+          ]
+        },
+        {
+          "techniques_name": "T1594-Search Victim-Owned Websites",
+          "sub_techniques": []
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.FrameworkMappingEntity"
+}]

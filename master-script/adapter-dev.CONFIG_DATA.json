@@ -1,0 +1,468 @@
+[{
+  "_id": {
+    "$oid": "676f7077b761f2db7b271f40"
+  },
+  "type": "Sink Elastic",
+  "properties": {
+    "application": {
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.messageSaved-in-0.group": "group",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "spring.cloud.stream.bindings.messageSaved-in-0.destination": "sub-test",
+      "elastic.destination.indexname": "raw_index",
+      "elastic.destination.logid": "logid",
+      "elastic.destination.isgenerate_logid": "true",
+      "spring.redis.sentinel.nodes": "unknown",
+      "spring.redis.sentinel.master": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "676fee59def435a4bb250f75"
+  },
+  "type": "Kafka Streams",
+  "properties": {
+    "application": {
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "spring.cloud.stream.bindings.internalProducer-out-0.destination": "sub-test",
+      "external.kafka.bootstrap.servers": "bootstrap_servers",
+      "external.kafka.group.id": "consumer_group_id",
+      "external.kafka.topic.id": "events",
+      "connection.details": "connection.details",
+      "spring.redis.sentinel.nodes": "unknown",
+      "spring.redis.sentinel.master": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "6789fe31dff42f1560c6e082"
+  },
+  "type": "Source Elastic",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "elastic.destination.indexname": "test_raw_data",
+      "spring.cloud.stream.bindings.addMessageToSource-out-0.destination": "sub-test",
+      "connection.failure.topic": "connection.failure.topic",
+      "stream.id": "stream.id",
+      "pipeline.version.name": "pipeline_version_name",
+      "spring.redis.sentinel.nodes": "unknown",
+      "spring.redis.sentinel.master": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "678f3e36ec6a88781cace2bb"
+  },
+  "type": "XmlToJsonProcessor",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "xmlinput",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "xmloutput",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "678f4046ec6a88781cace2bd"
+  },
+  "type": "Processor",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "grokinput",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "grokoutput",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "processor.groks": "grokPatterns",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic",
+      "spring.autoconfigure.exclude": "org.springframework.boot.autoconfigure.elasticsearch.ElasticsearchRestClientAutoConfiguration"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "678f407dec6a88781cace2bf"
+  },
+  "type": "JsonProcessor",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "spring.cloud.stream.kafka.binder.brokers": "kafkaBroker",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "jsoninput",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "jsonoutput",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "6791c3640b622f10edd32ad9"
+  },
+  "type": "Classification",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.consumer.auto-offset-reset": "earliest",
+      "service.node.id": "nodeId",
+      "spring.redis.sentinel.master": "${spring.redis.sentinel.master-adapter:mymaster}",
+      "spring.redis.sentinel.nodes": "${spring.redis.sentinel.nodes-adapter:localhost:6379}",
+      "spring.redis.sentinel.password": "${spring.redis.sentinel.password=-adapter:abcde}"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "67bd95419a8288da296c95c1"
+  },
+  "type": "Rule Builder",
+  "properties": {
+    "application": {
+      "elastic.destination.indexname": "##DESTINATION_INDEX_NAME##",
+      "rule.builder.logic.dto": "##RULE_LOGIC_DTO##",
+      "spring.redis.sentinel.master": "${spring.redis.sentinel.master-adapter:mymaster}",
+      "spring.redis.sentinel.nodes": "${spring.redis.sentinel.nodes-adapter:localhost:6379}",
+      "spring.redis.sentinel.password": "${spring.redis.sentinel.password=-adapter:abcde}"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "6814b2bd84279ca6f3fda86c"
+  },
+  "type": "Syslog Processor",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "grokinput",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "grokoutput",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "683d3b516a89de3fdb25d729"
+  },
+  "type": "Data Mapper",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "data_mapper_input",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "data_mapper_output",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "spring.cloud.stream.bindings.transformMessage-in-0.consumer.auto-offset-reset": "latest",
+      "isense.processor.mapper.config": "datamapper_config",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68d617b4d94208bb21d1d88c"
+  },
+  "type": "REST API",
+  "properties": {
+    "application": {
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "spring.cloud.stream.bindings.internalProducer-out-0.destination": "sub-test",
+      "connection.details": "connection.details",
+      "spring.cloud.stream.kafka.binder.brokers": "bootstrap_servers"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68e7a042f869c22ad4278241"
+  },
+  "type": "RESTAPIV2",
+  "properties": {
+    "application": {
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "spring.cloud.stream.bindings.internalProducer-out-0.destination": "sub-test",
+      "connection.details": "connection.details",
+      "spring.cloud.stream.kafka.binder.brokers": "bootstrap_servers",
+      "spring.kafka.producer.properties.max.request.size": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68f9f38f3c42e7cdfc892b7d"
+  },
+  "type": "Script Processor",
+  "properties": {
+    "application": {
+      "management.endpoints.web.exposure.include": "health,info,bindings",
+      "management.metrics.tags.application.guid": "${spring.cloud.application.guid:unknown}",
+      "management.management.metrics.tags.application.name": "${vcap.application.application_name:${spring.cloud.dataflow.stream.app.label:unknown}}",
+      "management.metrics.tags.application.type": "${spring.cloud.dataflow.stream.app.type:unknown}",
+      "management.metrics.tags.application": "${spring.cloud.dataflow.stream.name:unknown}-${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}",
+      "wavefront.application.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "wavefront.application.service": "${spring.cloud.dataflow.stream.app.label:unknown}-${spring.cloud.dataflow.stream.app.type:unknown}-${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.instance.index": "${vcap.application.instance_index:${spring.cloud.stream.instanceIndex:0}}",
+      "management.metrics.tags.stream.name": "${spring.cloud.dataflow.stream.name:unknown}",
+      "spring.cloud.stream.bindings.transformMessage-in-0.destination": "scriptinput",
+      "spring.cloud.stream.bindings.transformMessage-out-0.destination": "scriptoutput",
+      "spring.cloud.stream.bindings.transformMessage-in-0.group": "group-id",
+      "scriptConfig": "scriptConfig",
+      "service.node.id": "nodeId",
+      "pipeline.name": "pipelineName",
+      "fail.message.kafka.topic": "fail-msg-topic"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "691ecc695b322cd5646c0af3"
+  },
+  "type": "AWS CloudWatch",
+  "properties": {
+    "application": {
+      "spring.cloud.stream.bindings.internalProducer-out-0.destination": "${spring.cloud.stream.bindings.internalProducer-out-0.destination-adapter:unknown}",
+      "cloudwatch.region": "unknown",
+      "cloudwatch.access-key": "group-id",
+      "cloudwatch.secret-key": "scriptConfig",
+      "cloudwatch.endpoint": "unknown",
+      "aws.sts.role.arn": "nodeId",
+      "cloudwatch.connectionDetails": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "6980849e8214dffa3351f552"
+  },
+  "type": "FTP",
+  "properties": {
+    "application": {
+      "spring.cloud.stream.bindings.internalProducer-out-0.destination": "${spring.cloud.stream.bindings.internalProducer-out-0.destination-adapter:unknown}",
+      "spring.cloud.stream.kafka.binder.brokers": "bootstrap_servers",
+      "ftp.connection.details": "unknown"
+    },
+    "deployment": {
+      "kubernetes.limits.cpu": "500m",
+      "kubernetes.limits.memory": "512Mi",
+      "kubernetes.requests.cpu": "500m",
+      "kubernetes.requests.memory": "512Mi",
+      "kubernetes.environment-variables": "HOSTS_ENTRIES=172.31.252.185:gpn-kfk-b-kfk-prood-01#172.31.252.186:gpn-kfk-b-kfk-prood-02#172.31.252.202:gpn-kfk-b-kfk-prood-03#172.31.252.197:gpn-kub-wor-b-pro-03#172.31.252.183:gpn-scdf-b-data-uat-01#172.31.252.50:kafka-01#172.31.252.51:kafka-02#172.31.252.52:kafka-03#172.31.252.176:gpn-isns-kfk-b-tst-01",
+      "kubernetes.image-pull-secret": "dockerhub-secret"
+    }
+  }
+}]

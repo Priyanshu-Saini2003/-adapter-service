@@ -1,0 +1,1360 @@
+[{
+  "_id": {
+    "$oid": "6745a04fb8a8df4eda30955a"
+  },
+  "tableName": "Adapter",
+  "moduleName": "Adapter_Catalog",
+  "headerList": [
+    {
+      "fieldName": "adapterName",
+      "headerName": "ADAPTER NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "oem",
+      "headerName": "OEM",
+      "isActive": true
+    },
+    {
+      "fieldName": "domain",
+      "headerName": "DOMAIN",
+      "isActive": true
+    },
+    {
+      "fieldName": "subDomains",
+      "headerName": "SUB-DOMAIN(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "processingType",
+      "headerName": "PROCESSING TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "tags",
+      "headerName": "TAGS",
+      "isActive": true
+    },
+    {
+      "fieldName": "type",
+      "headerName": "TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "protocols",
+      "headerName": "PROTOCOL(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "action",
+      "headerName": "ACTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6757c8b14e5d5278be986d84"
+  },
+  "tableName": "All_Connections",
+  "moduleName": "Connections",
+  "headerList": [
+    {
+      "fieldName": "connectionId",
+      "headerName": "CONNECTION ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "connectionName",
+      "headerName": "CONNECTION NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "domain",
+      "headerName": "DOMAIN",
+      "isActive": true
+    },
+    {
+      "fieldName": "subDomains",
+      "headerName": "SUB-DOMAIN(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "protocols",
+      "headerName": "PROTOCOL(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "dataLakeType",
+      "headerName": "DATA LAKE TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "indexId",
+      "headerName": "INDEX ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "action",
+      "headerName": "ACTION",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6762ad017541d14f9c4368b1"
+  },
+  "tableName": "Datalake",
+  "moduleName": "Data_Ingestion",
+  "headerList": [
+    {
+      "fieldName": "title",
+      "headerName": "TITLE",
+      "isActive": true
+    },
+    {
+      "fieldName": "dataLakeType",
+      "headerName": "DATA LAKE TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "encryption",
+      "headerName": "ENCRYPTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "index",
+      "headerName": "INDEX(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "utilisedSpace",
+      "headerName": "UTILISED SPACE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6777c1873ad59f1962f1b971"
+  },
+  "tableName": "All_Pipeline",
+  "moduleName": "Pipeline",
+  "headerList": [
+    {
+      "fieldName": "group_id",
+      "headerName": "PIPELINE GROUP ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline_name",
+      "headerName": "PIPELINE NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "connection_id",
+      "headerName": "CONNECTION ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_date",
+      "headerName": "DATE CREATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "updated_date",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "67878a6f9a2a5040925641df"
+  },
+  "tableName": "All_Warehouse",
+  "moduleName": "warehouse",
+  "headerList": [
+    {
+      "fieldName": "title",
+      "headerName": "TITLE",
+      "isActive": true
+    },
+    {
+      "fieldName": "connection_type",
+      "headerName": "CONNECTION TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "index",
+      "headerName": "INDEX(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "utilised_space",
+      "headerName": "UTILISED SPACE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "678e41c02c65f917d29fa0cf"
+  },
+  "tableName": "Pipeline",
+  "moduleName": "Log_Details",
+  "headerList": [
+    {
+      "fieldName": "pipeline_id",
+      "headerName": "PIPELINE ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline_name",
+      "headerName": "PIPELINE NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_date",
+      "headerName": "DATE CREATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "updated_date",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "679343c0c50d04d742318a37"
+  },
+  "tableName": "Workstation",
+  "moduleName": "Logs",
+  "headerList": [
+    {
+      "fieldName": "logId",
+      "headerName": "LOG ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "message",
+      "headerName": "MESSAGE",
+      "isActive": true
+    },
+    {
+      "fieldName": "timestamp",
+      "headerName": "TIMESTAMP",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "67bdc76c7893596c7d6919a7"
+  },
+  "tableName": "Alarm_Rule",
+  "moduleName": "Rule",
+  "headerList": [
+    {
+      "fieldName": "severity",
+      "headerName": "SEVERITY",
+      "isActive": true
+    },
+    {
+      "fieldName": "rule_name",
+      "headerName": "NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "data_source",
+      "headerName": "DATA SOURCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline",
+      "headerName": "PIPELINE",
+      "isActive": true
+    },
+    {
+      "fieldName": "rule_type",
+      "headerName": "RULE TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "last_updated_time",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "67bdc7e27893596c7d6919a8"
+  },
+  "tableName": "Rule_Template",
+  "moduleName": "Template",
+  "headerList": [
+    {
+      "fieldName": "severity",
+      "headerName": "SEVERITY",
+      "isActive": true
+    },
+    {
+      "fieldName": "rule_name",
+      "headerName": "NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "data_source",
+      "headerName": "DATA SOURCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline",
+      "headerName": "PIPELINE",
+      "isActive": true
+    },
+    {
+      "fieldName": "rule_type",
+      "headerName": "RULE TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "last_updated_time",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "author",
+      "headerName": "AUTHOR",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "67c061c458c6ee82062dd932"
+  },
+  "tableName": "Related_Log",
+  "moduleName": "Log",
+  "headerList": [
+    {
+      "fieldName": "logid",
+      "headerName": "LOG ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "timestamp",
+      "headerName": "TIMESTAMP",
+      "isActive": true
+    },
+    {
+      "fieldName": "message",
+      "headerName": "MESSAGE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "67ced87e9b795db767481af8"
+  },
+  "tableName": "Alarm",
+  "moduleName": "Workstation_Alarm",
+  "headerList": [
+    {
+      "fieldName": "alarm_id",
+      "headerName": "ALARM ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "ci",
+      "headerName": "CI",
+      "isActive": true
+    },
+    {
+      "fieldName": "sia",
+      "headerName": "SIA",
+      "isActive": true
+    },
+    {
+      "fieldName": "nia",
+      "headerName": "NIA",
+      "isActive": true
+    },
+    {
+      "fieldName": "ip",
+      "headerName": "IP",
+      "isActive": true
+    },
+    {
+      "fieldName": "location",
+      "headerName": "LOCATION",
+      "isActive": true
+    },
+    {
+      "fieldName": "ci_type",
+      "headerName": "CI TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "severity",
+      "headerName": "SEVERITY",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "last_status_change_time",
+      "headerName": "LAST STATUS CHANGE TIME",
+      "isActive": true
+    },
+    {
+      "fieldName": "assigned_to",
+      "headerName": "ASSIGNED TO",
+      "isActive": true
+    },
+    {
+      "fieldName": "assigned_on",
+      "headerName": "ASSIGNED ON",
+      "isActive": true
+    },
+    {
+      "fieldName": "resolution_mode",
+      "headerName": "RESOLUTION MODE",
+      "isActive": true
+    },
+    {
+      "fieldName": "services",
+      "headerName": "SERVICES",
+      "isActive": true
+    },
+    {
+      "fieldName": "action_type",
+      "headerName": "ACTION TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_count",
+      "headerName": "EVENT COUNT",
+      "isActive": true
+    },
+    {
+      "fieldName": "incident",
+      "headerName": "INCIDENT",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_on",
+      "headerName": "CREATED DATE",
+      "isActive": true
+    },
+    {
+      "fieldName": "resolved_by",
+      "headerName": "RESOLVED BY",
+      "isActive": true
+    },
+    {
+      "fieldName": "resolved_on",
+      "headerName": "RESOLVED ON",
+      "isActive": true
+    },
+    {
+      "fieldName": "description",
+      "headerName": "DESCRIPTION",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6826cb3712a75027f0cd30e8"
+  },
+  "tableName": "All_Affected_Pipelines",
+  "moduleName": "Affected_Pipelines",
+  "headerList": [
+    {
+      "fieldName": "pipeline_id",
+      "headerName": "PIPELINE ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline_name",
+      "headerName": "PIPELINE NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "owners",
+      "headerName": "OWNER",
+      "isActive": true
+    },
+    {
+      "fieldName": "collaborators",
+      "headerName": "COLLABORATORS",
+      "isActive": true
+    },
+    {
+      "fieldName": "version",
+      "headerName": "VERSION",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_date",
+      "headerName": "DATE CREATED",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "682ebdab4648a2a457724bd2"
+  },
+  "tableName": "Schema_Header",
+  "moduleName": "Schema_Details",
+  "headerList": [
+    {
+      "fieldName": "column_name",
+      "headerName": "FIELDS",
+      "isActive": true
+    },
+    {
+      "fieldName": "data_type",
+      "headerName": "DATA TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "column_description",
+      "headerName": "DESCRIPTION",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "687ddeb6d0581c28bdd6388d"
+  },
+  "tableName": "Event_Classification_Header",
+  "moduleName": "Event_Classification",
+  "headerList": [
+    {
+      "fieldName": "trigger",
+      "headerName": "TRIGGER",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_classification_id",
+      "headerName": "EVENT CLASSIFICATION ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_classification_name",
+      "headerName": "EVENT CLASSIFICATION NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "origin",
+      "headerName": "ORIGIN",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "schema",
+      "headerName": "SCHEMA",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_type",
+      "headerName": "EVENT TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_by",
+      "headerName": "CREATED BY",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "687de45ad0581c28bdd63890"
+  },
+  "tableName": "Schema_Event_Classification_Header",
+  "moduleName": "Schema_Event_Classification",
+  "headerList": [
+    {
+      "fieldName": "event_classification_id",
+      "headerName": "EVENT CLASSIFICATION ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_classification_name",
+      "headerName": "EVENT CLASSIFICATION NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "origin",
+      "headerName": "ORIGIN",
+      "isActive": true
+    },
+    {
+      "fieldName": "schema",
+      "headerName": "SCHEMA",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_type",
+      "headerName": "EVENT TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_by",
+      "headerName": "CREATED BY",
+      "isActive": true
+    },
+    {
+      "fieldName": "created_on",
+      "headerName": "CREATED ON",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68889d45994564a9a92ebfdc"
+  },
+  "tableName": "Alert_Definition",
+  "moduleName": "Alert",
+  "headerList": [
+    {
+      "fieldName": "alertName",
+      "headerName": "ALERT NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "alertType",
+      "headerName": "ALERT TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "source",
+      "headerName": "SOURCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "alertActions",
+      "headerName": "ALERT ACTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "eventType",
+      "headerName": "EVENT TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "groupBy",
+      "headerName": "GROUP BY",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "lowLevelCategory",
+      "headerName": "LOW LEVEL CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "associatedSubCategory",
+      "headerName": "ASSOCIATED SUB CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "severity",
+      "headerName": "SEVERITY",
+      "isActive": true
+    },
+    {
+      "fieldName": "alertWaitTime",
+      "headerName": "WAIT TIME",
+      "isActive": true
+    },
+    {
+      "fieldName": "createdOn",
+      "headerName": "CREATED ON",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68918bd1ae3236c81a2fa5c0"
+  },
+  "tableName": "Active_Integration",
+  "moduleName": "Third_Party_Integration",
+  "headerList": [
+    {
+      "fieldName": "name",
+      "headerName": "INTEGRATION TITLE",
+      "isActive": true
+    },
+    {
+      "fieldName": "toolName",
+      "headerName": "TOOL",
+      "isActive": true
+    },
+    {
+      "fieldName": "schemaName",
+      "headerName": "SCHEMA",
+      "isActive": true
+    },
+    {
+      "fieldName": "selectedIntegration",
+      "headerName": "INTEGRATION",
+      "isActive": true
+    },
+    {
+      "fieldName": "api",
+      "headerName": "API",
+      "isActive": true
+    },
+    {
+      "fieldName": "updatedOn",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "689af1d1c6f4b63f518fa71d"
+  },
+  "tableName": "Alert_Event_Classification_Header",
+  "moduleName": "Alert_Event_Classification",
+  "headerList": [
+    {
+      "fieldName": "trigger",
+      "headerName": "TRIGGER",
+      "isActive": true
+    },
+    {
+      "fieldName": "eventClassificationId",
+      "headerName": "EVENT CLASSIFICATION ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "eventClassificationName",
+      "headerName": "EVENT CLASSIFICATION NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "origin",
+      "headerName": "ORIGIN",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "schema",
+      "headerName": "SCHEMA",
+      "isActive": true
+    },
+    {
+      "fieldName": "event_type",
+      "headerName": "EVENT TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "createdOn",
+      "headerName": "CREATED DATE",
+      "isActive": true
+    },
+    {
+      "fieldName": "updatedOn",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "group_by",
+      "headerName": "GROUP BY",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "low_level_category",
+      "headerName": "LOW-LEVEL CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "associated_sub_category",
+      "headerName": "ASSOCIATED SUB-CATEGORY",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68d0f591edf36ed7c57c9c91"
+  },
+  "tableName": "Data_Lake_Details",
+  "moduleName": "Data_Lake",
+  "headerList": [
+    {
+      "fieldName": "title",
+      "headerName": "TITLE",
+      "isActive": true
+    },
+    {
+      "fieldName": "dataLakeType",
+      "headerName": "DATA LAKE TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "encryption",
+      "headerName": "ENCRYPTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "index",
+      "headerName": "INDEX(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "utilisedSpace",
+      "headerName": "UTILISED SPACE",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "retention",
+      "headerName": "RETENTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "dataCategories",
+      "headerName": "DATA CATEGORIES",
+      "isActive": true
+    },
+    {
+      "fieldName": "compliance",
+      "headerName": "COMPLIANCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "action",
+      "headerName": "ACTION",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68d29afaedf36ed7c57c9ca6"
+  },
+  "tableName": "Data_Lake_Index",
+  "moduleName": "Indexes",
+  "headerList": [
+    {
+      "fieldName": "index",
+      "headerName": "INDEX ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "indexName",
+      "headerName": "INDEX NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "chunkType",
+      "headerName": "CHUNK TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "storage",
+      "headerName": "STORAGE USED",
+      "isActive": true
+    },
+    {
+      "fieldName": "timestamp",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "retentionDays",
+      "headerName": "RETENTION DAYS",
+      "isActive": true
+    },
+    {
+      "fieldName": "retentionSize",
+      "headerName": "RETENTION SIZE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68d4e50ece95c2f621e5ecae"
+  },
+  "tableName": "Data_Warehouse",
+  "moduleName": "warehouse",
+  "headerList": [
+    {
+      "fieldName": "title",
+      "headerName": "TITLE",
+      "isActive": true
+    },
+    {
+      "fieldName": "connection_type",
+      "headerName": "CONNECTION TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "encryption",
+      "headerName": "ENCRYPTION",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "category",
+      "headerName": "CATEGORY",
+      "isActive": true
+    },
+    {
+      "fieldName": "utilised_space",
+      "headerName": "UTILISED SPACE",
+      "isActive": true
+    },
+    {
+      "fieldName": "index",
+      "headerName": "INDEX(S)",
+      "isActive": true
+    },
+    {
+      "fieldName": "data_categories",
+      "headerName": "DATA CATEGORIES",
+      "isActive": true
+    },
+    {
+      "fieldName": "compliance",
+      "headerName": "COMPLIANCE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68d4e980ce95c2f621e5ecb0"
+  },
+  "tableName": "schemas",
+  "moduleName": "warehouse_schemas",
+  "headerList": [
+    {
+      "fieldName": "schemaName",
+      "headerName": "SCHEMA NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "indexes",
+      "headerName": "INDEXES",
+      "isActive": true
+    },
+    {
+      "fieldName": "storage",
+      "headerName": "STORAGE",
+      "isActive": true
+    },
+    {
+      "fieldName": "compliance",
+      "headerName": "COMPLIANCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "lastUpdated",
+      "headerName": "LAST UPDATED",
+      "isActive": true
+    },
+    {
+      "fieldName": "owner",
+      "headerName": "OWNER",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68d4eaf6ce95c2f621e5ecb2"
+  },
+  "tableName": "connected_pipelines",
+  "moduleName": "warehouse_pipeline",
+  "headerList": [
+    {
+      "fieldName": "pipeline_id",
+      "headerName": "PIPELINE ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "pipeline_name",
+      "headerName": "PIPELINE NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "owner",
+      "headerName": "OWNER",
+      "isActive": true
+    },
+    {
+      "fieldName": "collaborators",
+      "headerName": "COLLABORATORS",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "version",
+      "headerName": "VERSION",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69425e29840f192be7802abd"
+  },
+  "tableName": "Error_Details",
+  "moduleName": "Connections",
+  "headerList": [
+    {
+      "fieldName": "timeStamp",
+      "headerName": "TIMESTAMP",
+      "isActive": true
+    },
+    {
+      "fieldName": "log_id",
+      "headerName": "LOG ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "error_type",
+      "headerName": "ERROR TYPE",
+      "isActive": true
+    },
+    {
+      "fieldName": "description",
+      "headerName": "DESCRIPION",
+      "isActive": true
+    },
+    {
+      "fieldName": "actions",
+      "headerName": "ACTIONS",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69521731dccdccf604dcdb0e"
+  },
+  "tableName": "CVE module",
+  "moduleName": "CVE success",
+  "headerList": [
+    {
+      "fieldName": "Vendor",
+      "headerName": "VENDOR",
+      "isActive": true
+    },
+    {
+      "fieldName": "Model",
+      "headerName": "MODEL",
+      "isActive": true
+    },
+    {
+      "fieldName": "Version",
+      "headerName": "VERSION",
+      "isActive": true
+    },
+    {
+      "fieldName": "IP",
+      "headerName": "IP",
+      "isActive": true
+    },
+    {
+      "fieldName": "Host",
+      "headerName": "HOST",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6952174edccdccf604dcdb10"
+  },
+  "tableName": "CVE module",
+  "moduleName": "CVE error",
+  "headerList": [
+    {
+      "fieldName": "vendor",
+      "headerName": "VENDOR",
+      "isActive": true
+    },
+    {
+      "fieldName": "model",
+      "headerName": "MODEL",
+      "isActive": true
+    },
+    {
+      "fieldName": "version",
+      "headerName": "VERSION",
+      "isActive": true
+    },
+    {
+      "fieldName": "ip",
+      "headerName": "IP",
+      "isActive": true
+    },
+    {
+      "fieldName": "host",
+      "headerName": "HOST",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "error_message",
+      "headerName": "ERROR MESSAGE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6952188ddccdccf604dcdb12"
+  },
+  "tableName": "CVE module",
+  "moduleName": "CVE dashboard",
+  "headerList": [
+    {
+      "fieldName": "cve_id",
+      "headerName": "CVE ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "host",
+      "headerName": "HOST",
+      "isActive": true
+    },
+    {
+      "fieldName": "severity",
+      "headerName": "SEVERITY",
+      "isActive": true
+    },
+    {
+      "fieldName": "vendor",
+      "headerName": "VENDOR",
+      "isActive": true
+    },
+    {
+      "fieldName": "model",
+      "headerName": "MODEL",
+      "isActive": true
+    },
+    {
+      "fieldName": "base_score",
+      "headerName": "BASE SCORE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6952189cdccdccf604dcdb14"
+  },
+  "tableName": "CVE module",
+  "moduleName": "Affected Devices",
+  "headerList": [
+    {
+      "fieldName": "device_name",
+      "headerName": "DEVICE NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "ip_address",
+      "headerName": "IP ADDRESS",
+      "isActive": true
+    },
+    {
+      "fieldName": "host",
+      "headerName": "HOST",
+      "isActive": true
+    },
+    {
+      "fieldName": "os_version",
+      "headerName": "OS/Version",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69857c44e525bf7ac99c4435"
+  },
+  "tableName": "Runbook_Instance",
+  "moduleName": "Instance_details",
+  "headerList": [
+    {
+      "fieldName": "instance",
+      "headerName": "INSTANCE",
+      "isActive": true
+    },
+    {
+      "fieldName": "status",
+      "headerName": "STATUS",
+      "isActive": true
+    },
+    {
+      "fieldName": "start_time",
+      "headerName": "START TIME",
+      "isActive": true
+    },
+    {
+      "fieldName": "end_time",
+      "headerName": "END TIME",
+      "isActive": true
+    },
+    {
+      "fieldName": "error_message",
+      "headerName": "ERROR MESSAGE",
+      "isActive": true
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69857c85e525bf7ac99c4436"
+  },
+  "tableName": "Runbook",
+  "moduleName": "Runbook_details",
+  "headerList": [
+    {
+      "fieldName": "runbook_id",
+      "headerName": "RUNBOOK ID",
+      "isActive": true
+    },
+    {
+      "fieldName": "runbook_name",
+      "headerName": "RUNBOOK NAME",
+      "isActive": true
+    },
+    {
+      "fieldName": "last_run_time",
+      "headerName": "LAST RUN TIME",
+      "isActive": true
+    },
+    {
+      "fieldName": "instance_count",
+      "headerName": "INSTANCE COUNT",
+      "isActive": true
+    },
+    {
+      "fieldName": "action",
+      "headerName": "ACTION",
+      "isActive": true
+    }
+  ]
+}]

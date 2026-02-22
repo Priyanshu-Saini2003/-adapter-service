@@ -1,0 +1,567 @@
+[{
+  "_id": {
+    "$oid": "67403624836fd91183cb615f"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Network Infrastructure"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6160"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Telecommunications Protocols"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6161"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Telecom Services & Applications"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6162"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Network Security"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6163"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Telecom Billing & Customer Care"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6164"
+  },
+  "domain_id": "674021f7836fd91183b42d90",
+  "name": "Telecom Data Analytics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6165"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Health IT Systems"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6166"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Telemedicine & Telehealth"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6167"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Medical Devices"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6168"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Health Data Analytics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6169"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "AI & Machine Learning"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616a"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Healthcare Security & Privacy"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616b"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Pharmaceutical Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616c"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Medical Imaging"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616d"
+  },
+  "domain_id": "674021f7836fd91183b42d91",
+  "name": "Bioinformatics & Genomics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616e"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Core Banking Systems"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb616f"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Digital Banking & Fintech"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6170"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Payments Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6171"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Risk & Compliance Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6172"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Fraud Detection & Prevention"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6173"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Investment & Trading Technologies"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6174"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Insurance Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6175"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Blockchain & Distributed Ledger Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6176"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "CRM & Customer Support"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6177"
+  },
+  "domain_id": "674021f7836fd91183b42d92",
+  "name": "Data Analytics & BI"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6178"
+  },
+  "domain_id": "674021f7836fd91183b42d93",
+  "name": "E-Government & Digital Services"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6179"
+  },
+  "domain_id": "674021f7836fd91183b42d93",
+  "name": "Public Safety & Law Enforcement"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617a"
+  },
+  "domain_id": "674021f7836fd91183b42d93",
+  "name": "Government Data Analytics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617b"
+  },
+  "domain_id": "674021f7836fd91183b42d93",
+  "name": "Smart Cities & Urban Management"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617c"
+  },
+  "domain_id": "674021f7836fd91183b42d94",
+  "name": "Renewable Energy Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617d"
+  },
+  "domain_id": "674021f7836fd91183b42d94",
+  "name": "Energy Storage"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617e"
+  },
+  "domain_id": "674021f7836fd91183b42d94",
+  "name": "Smart Grids & IoT"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb617f"
+  },
+  "domain_id": "674021f7836fd91183b42d94",
+  "name": "Energy Analytics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6180"
+  },
+  "domain_id": "674021f7836fd91183b42d94",
+  "name": "Oil & Gas Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6181"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Learning Management Systems"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6182"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Virtual Classrooms & Collaboration"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6183"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "E-Learning & Online Courses"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6184"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Adaptive Learning Technologies"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6185"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "AI & Machine Learning in Education"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6186"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Gamification & Gamified Learning"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6187"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Digital Content & Educational Media"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6188"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Assessment & Exam Platforms"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6189"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Virtual & Augmented Reality"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618a"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Learning Analytics & Data Insights"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618b"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Mobile Learning (M-Learning)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618c"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Content Authoring & Creation Tools"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618d"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Student Information Systems (SIS)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618e"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Cloud-based Education Platforms"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb618f"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Digital Credentials & Badges"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6190"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Social Learning Platforms"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6191"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Education Administration Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6192"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Content Management Systems (CMS)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6193"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "E-Assessment & Certification Systems"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6194"
+  },
+  "domain_id": "674021f7836fd91183b42d95",
+  "name": "Learning & Training Simulation"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6195"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Industrial IoT (IIoT)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6196"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Automation & Robotics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6197"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Additive Manufacturing (3D Printing)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6198"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Computer-Aided Design (CAD)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb6199"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Computer-Aided Manufacturing (CAM)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619a"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Product Lifecycle Management (PLM)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619b"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Manufacturing Execution Systems (MES)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619c"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Supply Chain & Logistics Tech"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619d"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Enterprise Resource Planning (ERP)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619e"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Digital Twin Technology"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb619f"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Smart Manufacturing & Industry 4.0"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a0"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Predictive Maintenance"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a1"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Energy Management & Efficiency"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a2"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Quality Control & Inspection Systems"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a3"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Virtual & Augmented Reality (VR/AR)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a4"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Manufacturing Analytics"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a5"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Artificial Intelligence & Machine Learning"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a6"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Smart Factories & Connected Machines"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a7"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Supply Chain Traceability"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a8"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Augmented Reality for Maintenance"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61a9"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "CNC (Computer Numerical Control)"
+},
+{
+  "_id": {
+    "$oid": "67403624836fd91183cb61aa"
+  },
+  "domain_id": "674021f7836fd91183b42d96",
+  "name": "Warehouse Automation"
+},
+{
+  "_id": {
+    "$oid": "6985f5d5e7f23df500cf2c1c"
+  },
+  "domain_id": "6985f50be7f23df500cf2c17",
+  "name": "Server"
+},
+{
+  "_id": {
+    "$oid": "6985f605e7f23df500cf2c1e"
+  },
+  "domain_id": "6985f50be7f23df500cf2c17",
+  "name": "Network"
+},
+{
+  "_id": {
+    "$oid": "6985f61be7f23df500cf2c20"
+  },
+  "domain_id": "6985f50be7f23df500cf2c17",
+  "name": "Storage"
+},
+{
+  "_id": {
+    "$oid": "6985f62ae7f23df500cf2c22"
+  },
+  "domain_id": "6985f50be7f23df500cf2c17",
+  "name": "Security"
+},
+{
+  "_id": {
+    "$oid": "6985f650e7f23df500cf2c24"
+  },
+  "domain_id": "6985f50be7f23df500cf2c17",
+  "name": "Cloud"
+}]

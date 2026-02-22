@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "67dbe4f54978ce70933157e5"
+  },
+  "name": "Syslog"
+},
+{
+  "_id": {
+    "$oid": "67dbe5634978ce70933157e6"
+  },
+  "name": "JSON"
+},
+{
+  "_id": {
+    "$oid": "685e372b9b5656997b3ae8bd"
+  },
+  "name": "Custom"
+},
+{
+  "_id": {
+    "$oid": "691d9ee2326e40bd9a6087f6"
+  },
+  "name": "Inventory"
+},
+{
+  "_id": {
+    "$oid": "6981a0198214dffa3351f558"
+  },
+  "name": "CSV"
+}]

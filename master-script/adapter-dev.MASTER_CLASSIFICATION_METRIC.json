@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c739b"
+  },
+  "metric_category": "Infrastructure Health",
+  "metric_types": [
+    {
+      "type": "Network Device Logs",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c739c"
+  },
+  "metric_category": "Application Performance",
+  "metric_types": [
+    {
+      "type": "Application Logs",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c739d"
+  },
+  "metric_category": "Security Incident",
+  "metric_types": [
+    {
+      "type": "Security Logs",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c739e"
+  },
+  "metric_category": "Network Monitoring",
+  "metric_types": [
+    {
+      "type": "Network Connection/Performance Logs",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c739f"
+  },
+  "metric_category": "Cloud and Virtualization",
+  "metric_types": [
+    {
+      "type": "Virtualization/Cloud Infrastructure",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c73a0"
+  },
+  "metric_category": "Anomaly Detection",
+  "metric_types": [
+    {
+      "type": "Anomalies and Suspicious Patterns",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2ce6d7e76329d291c73a1"
+  },
+  "metric_category": "SLA and Compliance",
+  "metric_types": [
+    {
+      "type": "SLA and Service Availability",
+      "isCustom": false
+    }
+  ],
+  "isCustom": false
+}]

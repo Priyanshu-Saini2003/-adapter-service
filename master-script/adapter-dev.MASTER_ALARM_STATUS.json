@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "67da75207b519a597cd7a78f"
+  },
+  "name": "New"
+},
+{
+  "_id": {
+    "$oid": "67da75917b519a597cd7a790"
+  },
+  "name": "In Progress"
+},
+{
+  "_id": {
+    "$oid": "67da75b17b519a597cd7a791"
+  },
+  "name": "Resolved"
+},
+{
+  "_id": {
+    "$oid": "67da75fe7b519a597cd7a792"
+  },
+  "name": "Closed"
+}]

@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6757eb1e13d1d99562ec908f"
+  },
+  "type": "CATS-DataLake",
+  "category": "Internal",
+  "_class": "com.in2it.cats.adapter.entity.DataLakeCategoryMaster",
+  "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAASCAYAAAC9+TVUAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAHDSURBVDhPrZS/MwNREMe/+yIykcy4SWGcyFBkKDQxk1TMSGqFS8OMSkGvoOcf8KNNg78A4w8QM1SaSBdVGrTMMCE/bu07LnISp+Cqe7tvP2/3+/YtocfH5QHLtrFA4CyIxp0tzEUGVVWwsU9TjVJnGHUu6sdGSiXeNlWQlnvB2zYBEtfyNI1HbWtDNIAJ51BsBMzGlerHjD8IjxRs5HRWDqQNIBhOIDH6EvVbUjTxK4jtaQfyemoU5WfOU2eoVekzW5O+EPAF2TWL+NgYryus9Nrcb7492yGKfvcpsqsItEquwJROp7dkkycLN6huDN2XVwsjHgiRiMknWBo9cu0aUiWisZ/Svt44+cm1jaW4TgCUyWTYr24fCATiaPoHCD9JSc5t/k85n8Jme5Ukwt6V1wpxj49FWCXCLo4etoXFwa6BJtbF0K2NOfyCSDTSfQBVpYgb5OadN/TR9oWdotyQ55qF+IBk0vRvNhSBZv4TspuSRDRo0A3ieLyCcNi/Y1nEpWDq6xUXvkAci10iFpv1zcIBBLK6JM8ogAaZ5iaikd9GwQWoZSGX944Cz6nnZ5asLZFahhI+uplZArWgas8V1I15B1CanfvUNsQ6AAAAAElFTkSuQmCC",
+  "title": "Midrand DC",
+  "encryption": []
+}]

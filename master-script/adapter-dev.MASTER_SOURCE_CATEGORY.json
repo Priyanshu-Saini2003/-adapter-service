@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6773df31ddfe1676acc424f9"
+  },
+  "category_name": "Database"
+},
+{
+  "_id": {
+    "$oid": "6773df31ddfe1676acc424fa"
+  },
+  "category_name": "File"
+},
+{
+  "_id": {
+    "$oid": "6773df31ddfe1676acc424fb"
+  },
+  "category_name": "Big Data & NoSQL"
+},
+{
+  "_id": {
+    "$oid": "6773df31ddfe1676acc424fc"
+  },
+  "category_name": "Marketing"
+},
+{
+  "_id": {
+    "$oid": "6773df31ddfe1676acc424fd"
+  },
+  "category_name": "Collaboration"
+},
+{
+  "_id": {
+    "$oid": "6776227da4819a2be0d0cf90"
+  },
+  "category_name": "All Source"
+},
+{
+  "_id": {
+    "$oid": "6776651ad0128cd191779273"
+  },
+  "category_name": "ERP & CRM"
+},
+{
+  "_id": {
+    "$oid": "6776651ad0128cd191779274"
+  },
+  "category_name": "Accounting"
+},
+{
+  "_id": {
+    "$oid": "6776651ad0128cd191779275"
+  },
+  "category_name": "E-commerce"
+},
+{
+  "_id": {
+    "$oid": "6776651ad0128cd191779276"
+  },
+  "category_name": "Analytics"
+}]

@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "68d0e6a3c2c7ae23e2761e2c"
+  },
+  "name": "Repeat"
+},
+{
+  "_id": {
+    "$oid": "68d0e6d4c2c7ae23e2761e2d"
+  },
+  "name": "Never"
+}]

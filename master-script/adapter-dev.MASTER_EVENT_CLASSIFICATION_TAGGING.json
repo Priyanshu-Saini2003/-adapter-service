@@ -1,0 +1,44 @@
+[{
+  "_id": {
+    "$oid": "687e2ac6c36d8616f40c3c42"
+  },
+  "event_category": "NetworkActivity",
+  "_class": "com.in2it.cats.adapter.v2.entity.EventClassificationTaggingEntity"
+},
+{
+  "_id": {
+    "$oid": "687e2bdec36d8616f40c3c43"
+  },
+  "event_category": "SystemActivity",
+  "associated_subcategory": "Hardware Activity",
+  "low_level_Category": "Resource Utilization",
+  "event_type": "CPU Utilization / memory Utilization",
+  "_class": "com.in2it.cats.adapter.v2.entity.EventClassificationTaggingEntity"
+},
+{
+  "_id": {
+    "$oid": "687e2c41c36d8616f40c3c44"
+  },
+  "event_category": "SystemActivity",
+  "associated_subcategory": "Hardware Activity",
+  "low_level_Category": "Hardware Failure",
+  "event_type": "Card / Modules failed",
+  "_class": "com.in2it.cats.adapter.v2.entity.EventClassificationTaggingEntity"
+},
+{
+  "_id": {
+    "$oid": "687e2c65c36d8616f40c3c45"
+  },
+  "event_category": "SystemActivity",
+  "associated_subcategory": "Hardware Activity",
+  "low_level_Category": "Environmental Activity",
+  "event_type": "Temp Alert",
+  "_class": "com.in2it.cats.adapter.v2.entity.EventClassificationTaggingEntity"
+},
+{
+  "_id": {
+    "$oid": "687e2c81c36d8616f40c3c46"
+  },
+  "event_category": "ServiceActivity",
+  "_class": "com.in2it.cats.adapter.v2.entity.EventClassificationTaggingEntity"
+}]

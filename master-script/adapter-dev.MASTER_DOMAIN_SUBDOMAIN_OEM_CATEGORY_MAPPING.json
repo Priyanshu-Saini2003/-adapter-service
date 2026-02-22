@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "6864e6c2c3a5ea200eae8dd2"
+  },
+  "domain": "Network and Telecom",
+  "log_category": "NetworkLogs",
+  "oem": "OpenNMS",
+  "sub_domain": "IP"
+},
+{
+  "_id": {
+    "$oid": "6877a43e0b3b2917601a5eb7"
+  },
+  "domain": "Network and Telecom",
+  "log_category": "Distributed Tracesl",
+  "oem": "Tacacs",
+  "sub_domain": "IP"
+},
+{
+  "_id": {
+    "$oid": "6864e7cfc3a5ea200eae8dd6"
+  },
+  "domain": "Network and Telecom",
+  "sub_domain": "IP",
+  "oem": "Huawei",
+  "log_category": "NetworkLogs"
+},
+{
+  "_id": {
+    "$oid": "6864e8ffc3a5ea200eae8dd9"
+  },
+  "domain": "Network and Telecom",
+  "sub_domain": "IP",
+  "oem": "Prometheous",
+  "log_category": "PerformanceLogs"
+},
+{
+  "_id": {
+    "$oid": "6864e98bc3a5ea200eae8ddb"
+  },
+  "domain": "Network and Telecom",
+  "sub_domain": "Optical/TX",
+  "oem": "Huawei",
+  "log_category": "NetworkLogs"
+},
+{
+  "_id": {
+    "$oid": "6864e9dcc3a5ea200eae8ddd"
+  },
+  "domain": "Network and Telecom",
+  "sub_domain": "Microwave",
+  "oem": "Huawei",
+  "log_category": "NetworkLogs"
+},
+{
+  "_id": {
+    "$oid": "6877a43e0b3b2917601a5eb8"
+  },
+  "domain": "Security",
+  "sub_domain": "Firewall",
+  "oem": "Cisco",
+  "log_category": "CiscoASA"
+},
+{
+  "_id": {
+    "$oid": "6877a43e0b3b2917601a5eb9"
+  },
+  "domain": "DataCenter",
+  "sub_domain": "Server",
+  "oem": "MicroSoft",
+  "log_category": "Audit Logs"
+}]

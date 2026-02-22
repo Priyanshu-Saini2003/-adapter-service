@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "68a45feaee55e70f5f6aaf95"
+  },
+  "name": "Ticket Resolved"
+},
+{
+  "_id": {
+    "$oid": "68a4605bee55e70f5f6aaf96"
+  },
+  "name": "Workaround Applied"
+},
+{
+  "_id": {
+    "$oid": "68a46086ee55e70f5f6aaf97"
+  },
+  "name": "Automated Remediation"
+},
+{
+  "_id": {
+    "$oid": "68a460a3ee55e70f5f6aaf98"
+  },
+  "name": "Informational / Expected Behavior"
+},
+{
+  "_id": {
+    "$oid": "68a460b3ee55e70f5f6aaf99"
+  },
+  "name": "Self-Resolved"
+},
+{
+  "_id": {
+    "$oid": "68a460c2ee55e70f5f6aaf9a"
+  },
+  "name": "Misconfiguration"
+},
+{
+  "_id": {
+    "$oid": "68a460dbee55e70f5f6aaf9b"
+  },
+  "name": "No Impact Observed"
+},
+{
+  "_id": {
+    "$oid": "68a460f0ee55e70f5f6aaf9c"
+  },
+  "name": "Noise / Duplicate"
+},
+{
+  "_id": {
+    "$oid": "68a46106ee55e70f5f6aaf9d"
+  },
+  "name": "Test Event"
+},
+{
+  "_id": {
+    "$oid": "68a46118ee55e70f5f6aaf9e"
+  },
+  "name": "Third-Party Responsibility"
+},
+{
+  "_id": {
+    "$oid": "68a4612cee55e70f5f6aaf9f"
+  },
+  "name": "Non-Monitored Asset"
+},
+{
+  "_id": {
+    "$oid": "68a4613fee55e70f5f6aafa0"
+  },
+  "name": "Old / Stale Alert"
+},
+{
+  "_id": {
+    "$oid": "68a4614fee55e70f5f6aafa1"
+  },
+  "name": "Ticket Merged"
+}]

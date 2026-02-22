@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "68bac834041273c02deceb44"
+  },
+  "module_name": "alert",
+  "kpi_name": "operationalWidget",
+  "kpi": [
+    {
+      "title": "Operational Efficiency",
+      "checked": true,
+      "widget": [
+        {
+          "name": "Total Alerts Volume",
+          "checked": true
+        },
+        {
+          "name": "Alerts to Ticket Ratio",
+          "checked": true
+        },
+        {
+          "name": "Ticket Resolution %",
+          "checked": true
+        },
+        {
+          "name": "Critical Alerts Unacknowledged",
+          "checked": true
+        },
+        {
+          "name": "Actioned Alerts %",
+          "checked": true
+        }
+      ]
+    },
+    {
+      "title": "Alert Quality & Accuracy",
+      "checked": true,
+      "widget": [
+        {
+          "name": "Event to Alert Ratio",
+          "checked": true
+        }
+      ]
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68bac8a2041273c02deceb46"
+  },
+  "module_name": "alert",
+  "kpi_name": "graphWidget",
+  "kpi": {
+    "widget": [
+      {
+        "name": "Total Alerts Volume",
+        "checked": true
+      }
+    ]
+  }
+}]

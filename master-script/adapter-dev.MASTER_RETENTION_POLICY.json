@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "68df72f72b1b8a27cdc43d9d"
+  },
+  "retentionDays": 30,
+  "retentionSize": 1,
+  "availableSize": 0,
+  "dataLakeId": "6757eb1e13d1d99562ec908f",
+  "totalDataLakeSize": 0,
+  "isArchivalEnable": false,
+  "isActive": true,
+  "_class": "com.in2it.cats.adapter.entity.DataLakeRetentionPolicyEntity"
+}]

@@ -1,0 +1,5288 @@
+[{
+  "_id": {
+    "$oid": "686506619268708f805f7ddc"
+  },
+  "schema_name": "common-security-logs",
+  "schema_description": "common-security-logs-description",
+  "schema_category": "common-security-logs-category",
+  "header_list": [
+    {
+      "column_name": "CommunicationDirection",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Any information about the direction the observed communication has taken. Valid values: 0 = Inbound, 1 = Outbound.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "eventId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Auto Generated ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DestinationIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The destination IpV4 address that the event refers to in an IP network.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DestinationPort",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Destination port. Valid values: 0 - 65535.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DestinationTranslatedAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies the translated destination referred to by the event in an IP network, as an IPv4 IP address.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DestinationTranslatedPort",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Port after translation, such as a firewall Valid port numbers: 0 - 65535.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceAction",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The action mentioned in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The IPv4 address of the device generating the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceEventCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Represents the category assigned by the originating device. Devices often use their own categorization schema to classify event. Example: '/Monitor/Disk/Read'.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceEventClassID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "String or integer that serves as a unique identifier per event type.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceFacility",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The facility generating the event. For example: auth or local1.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The FQDN associated with the device node, when a node is available. For example: host.domain.com or host.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceTimeZone",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Timezone of the device generating the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceVendor",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "String that together with device product and version definitions, uniquely identifies the type of sending device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceVersion",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "String that together with device product and version definitions, uniquely identifies the type of sending device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventType",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Event type. Value values include: 0: base event, 1: aggregated, 2: correlation event, 3: action event. Note: This event can be omitted for base events.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogSeverity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A string or integer that describes the importance of the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Message",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A message that gives more details about the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OriginalLogSeverity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A non-mapped version of LogSeverity.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProcessID",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Defines the ID of the process on the device generating the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Protocol",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Transport protocol that identifies the Layer-4 protocol used.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The source that an event refers to in an IP network, as an IPv4 address.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourcePort",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The source port number. Valid port numbers are 0 - 65535.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceSystem",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "If we have some agent in betweem Device and Isense . E.g. Rsyslog, Kafka",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceTranslatedAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies the translated source that the event refers to in an IP network.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceTranslatedPort",
+      "data_type": "Integer",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Source port after translation, such as a firewall. Valid port numbers are 0 - 65535.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Event collection time in UTC.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Type",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the table",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceEventSubCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Category of the security event (e.g., login attempt, data breach).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceZone",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The network zone of the source, as defined by the reporting device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DestinationZone",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The network zone of the Desitnation, as defined by the reporting device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ACLName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Access Control List name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "connection_status",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Network Connection Status",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceInterface",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Permit / Deny",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "common-security-logs-first-mapper",
+      "header_mapping_list": [
+        {
+          "source_column_name": "winlog_event_data_LogonType",
+          "destination_column_name": "LogonTypeName",
+          "transformation_type": "lookup",
+          "lookup_data": {
+            "LogonTypeName": {
+              "Type 2": "Interactive",
+              "Type 3": "Network",
+              "Type 4": "Batch",
+              "Type 5": "Service",
+              "Type 7": "Unlock",
+              "Type 8": "NetworkCleartext",
+              "Type 9": "NewCredentials",
+              "Type 10": "RemoteInteractive",
+              "Type 11": "CachedInteractive"
+            }
+          },
+          "script": " "
+        },
+        {
+          "source_column_name": "eventId",
+          "destination_column_name": "eventId",
+          "transformation_type": "one_two_one"
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.SchemaDetailsMaster"
+},
+{
+  "_id": {
+    "$oid": "682dc414b631024e2a43874b"
+  },
+  "schema_name": "security_events",
+  "schema_description": "description",
+  "schema_category": "category",
+  "header_list": [
+    {
+      "column_name": "_BilledSize",
+      "data_type": "Real",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "eventId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Auto Generated ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "_IsBillable",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "_ResourceId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier for the resource that the record is associated with",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "_SubscriptionId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier for the subscription that the record is associated with",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccessList",
+      "data_type": "String",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "Determines whether a user or service has the correct permission level to perform the operation",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccessMask",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hexadecimal mask for the requested or performed operation",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccessReason",
+      "data_type": "String",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "The reason that access was granted or denied",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Account",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The Security context for services or users",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Subject’s domain or computer name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountExpires",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The date when the account expires",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the account that requested the “remove domain trust” operation",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountSessionIdentifier",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier that is generated by the machine when the session is created",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies whether the account is a computer account (machine) or a user's",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Activity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The descriptive title of the event occurred",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AdditionalInfo",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional info provided by the source, not mapped to other fields, represented by a list",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AdditionalInfo2",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional info provided by the source, not mapped to other fields, represented by a list",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AllowedToDelegateTo",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The list of SPNs to which this account can present delegated credentials",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Attributes",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional information about the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuditPolicyChanges",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Events generated when changes are made to audit policy or audit settings on a file or registry key",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuditsDiscarded",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Number of audit messages that were discarded",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationLevel",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Number of audit messages that were discarded (appears repeated—consider verifying meaning)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationPackageName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of loaded Authentication Package in the format: DLL_PATH_AND_NAME: AUTH_PACKAGE_NAME",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationProvider",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identity of the provider responsible for the authentication process",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationServer",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Server where the authentication provider is located",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationService",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The service in which located the authentication provider.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The type of authentication that was used for the event (e.g., two-factor, biometric).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AzureDeploymentID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Azure deployment ID of the cloud service the log belongs to.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AzureTableName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the table where the event data is stored.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CACertificateHash",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hash of the CA certificate used to authenticate the user.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CalledStationID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "ID of the station that initiated the action leading to the security event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CallerProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hexadecimal PID of the process that attempted the logon.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CallerProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Full path and name of the executable for the process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CallingStationID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "ID of the station that initiated the action leading to the security event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CAPublicKeyHash",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hash identifying the CA's public key that issued a certificate.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CategoryId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Category of the security event (e.g., login attempt, data breach).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CertificateDatabaseHash",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hash identifying the database that issued a certificate.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Channel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Channel to which the event was logged.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClassId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "'Class Guid' attribute of device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClassName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "'Class' attribute of device.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClientAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "IP address from which the TGT request was received.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClientIPAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "IP address of the computer that initiated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClientName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the computer from which the user was reconnected (may be 'Unknown').",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CommandLine",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Command line arguments passed to an involved application or process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CompatibleIds",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "'Compatible Ids' attribute of device (found in Device Manager > Details).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Computer",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the computer where the event occurred.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Correlation",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Activity identifiers used to group related events.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DCDNSName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "DNS name of the domain controller involved in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceDescription",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Description of the device involved in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique identifier of the device involved in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DisplayName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Display name in address book (usually a combination of first, middle initial, and last name).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Disposition",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Outcome/resolution of the event (e.g., resolved, action taken).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DomainBehaviorVersion",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "msDS-Behavior-Version domain attribute (numeric value).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of a removed trusted domain.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DomainPolicyChanged",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates whether any domain policies have been changed as part of the event (password policies, security policies, etc).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DomainSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID of the trust partner. This parameter might not be captured in the event, and in that case appears as 'NULL SID'.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EAPType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The type of Extensible Authentication Protocol (EAP) that was used for the event authentication process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ElevatedToken",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A 'Yes' or 'No' flag. If 'Yes', then the session this event represents is elevated and has administrator privileges.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ErrorCode",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Contains error code for Failure events. For Success events this parameter has '0x0' value.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventData",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Event specific data associated with the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "eventId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The identifier that the provider used to identify the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventLevelName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The rendered message string of the level specified in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventOriginId",
+      "data_type": "String",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "VM ID obtained from the Azure Instance Metadata Service (IMDS).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventRecordId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The record number assigned to the event when it was logged.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventSourceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the software that logs the event (application or a subcomponent).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ExtendedQuarantineState",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The state of the network quarantine process, if applicable.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FailureReason",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Textual explanation of Status field value. For this event, it typically has 'Account locked out' value.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FileHash",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The hash value for any files that were accessed or modified as part of the event, or any files that were used in the authentication or authorization process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FilePath",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Full path and filename of the key file on which the operation was performed.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FilePathNoUser",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The path of any files that are related to the event, excluding the username or other user-specific information.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Filter",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Filters that are used in the performed event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ForceLogoff",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "'\\Security Settings\\Local Policies\\Security Options\\Network security: Force logoff when logon hours expire' group policy.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Fqbn",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The fully qualified binary name (FQBN) for any files that are related to the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FullyQualifiedSubjectMachineName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The fully qualified domain name (FQDN) of the machine that initiated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FullyQualifiedSubjectUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The username of the user or service that initiated the event in FQDN format.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "GroupMembership",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The list of group SIDs which logged account belongs to (member of). Event Viewer automatically tries to resolve SIDs and show the account name.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "HandleId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hexadecimal value of a handle to Object Name. Used for event correlation.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "HardwareIds",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "'Hardware Ids' attribute of device (found in Device Manager > Details tab).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "HomeDirectory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User's home directory. Must be a network UNC path (e.g., \\\\Server\\Share\\Directory).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "HomePath",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User's home path. Must be a network UNC path.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ImpersonationLevel",
+      "data_type": "String",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "Security impersonation level (SecurityAnonymous, SecurityIdentification, SecurityImpersonation, SecurityDelegation).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LockoutThreshold",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Group policy for account lockout threshold.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LoggingResult",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Result of the logon process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonGuid",
+      "data_type": "Guid",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "GUID for correlating logon events.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonHours",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hours account is allowed to logon.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hexadecimal logon ID used for correlation.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Registered logon process name.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonType",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of logon performed.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonTypeName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of logon/authentication event (e.g., Interactive, Network).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MachineAccountQuota",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Modified ms-DS-MachineAccountQuota domain attribute.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MachineInventory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hardware/software configuration details of the computer.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MachineLogon",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Info about successful machine logon.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ManagementGroupName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional info based on resource type.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MandatoryLabel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Integrity label ID assigned to new process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MaxPasswordAge",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Max days a password can be used.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MemberName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User account involved in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MemberSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID of the involved user account.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MG",
+      "data_type": "Guid",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "Management Group GUID.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MinPasswordAge",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Minimum days a password must be used.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MinPasswordLength",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Minimum number of characters in a password.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MixedDomainMode",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "System/domain controller mode.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NASIdentifier",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifier of the network access server.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NASIPv4Address",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "IPv4 address of the NAS.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NASIPv6Address",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "IPv6 address of the NAS.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NASPort",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Port on the NAS used in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NASPortType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of NAS used.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NetworkPolicyName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the network policy.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewDate",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New date in UTC (format: YYYY-MM-DD).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewMaxUsers",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New max number of users allowed.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Hexadecimal process ID of the new process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Full path and name of the executable.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewRemark",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New value of network share comment field.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewShareFlags",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Share flags of the resource.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New time in UTC (format: YYYY-MM-DDThh:mm:ss.nnnnnnnZ).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewUacValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New UAC flags (controls password, lockout, etc.).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New value for changed registry key.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewValueType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "New type of changed registry key.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name and path of accessed object (e.g., file path).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectServer",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Windows subsystem name.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of accessed object.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectValueName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of modified registry key value.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OemInformation",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "OEM associated with the device/system.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldMaxUsers",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous max number of users allowed.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldRemark",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous value of network share comment field.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldShareFlags",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous share flags.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldUacValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous UAC value.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous value of changed registry key.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldValueType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous type of changed registry key.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Opcode",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Opcode as defined by SystemPropertiesType.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OperationType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of operation performed on object.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PackageName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "LAN Manager sub-package used during logon.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the parent process associated with the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PartitionKey",
+      "data_type": "String",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "Unique identifier used to group related events together.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PasswordHistoryLength",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "“Enforce password history” group policy under Security Settings. Numeric value.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PasswordLastSet",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Last time the account’s password was modified.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PasswordProperties",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Password policies or properties, e.g., length, complexity, expiration.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PreviousDate",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The previous date associated with the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PreviousTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Previous time in UTC (YYYY-MM-DDThh:mm:ss.nnnnnnnZ).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PrimaryGroupId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Relative Identifier (RID) of user’s object primary group.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PrivateKeyUsageCount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The number of times a private key has been used.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PrivilegeList",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User, group, or system privileges associated with the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Process",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the process that generates the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies the process that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Full path and name of the executable for the process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProfilePath",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Path to the account's profile (can be null, absolute, or UNC path).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Properties",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Object properties accessed (can be empty).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProtocolSequence",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Protocol used for an authentication attempt.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProxyPolicyName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the policy used to configure the proxy server.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "QuarantineHelpURL",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "URL for help with network quarantine issues.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "QuarantineSessionID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifier of the session where file was assessed for quarantine.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "QuarantineSessionIdentifier",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifier of the session where file was assessed for quarantine.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "QuarantineState",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates if the file is quarantined.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "QuarantineSystemHealthResult",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Status report for files that have been quarantined.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RelativeTargetName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Relative name of the accessed target file or folder. Relative to the network share. “\\” for the share itself.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RemoteIpAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The IP address of the computer that initiated a remote connection.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RemotePort",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The port number of the remote computer that initiated a connection.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Requester",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The event requester identifier.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RequestId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier associated with particular requests (e.g., HTTP).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RestrictedAdminMode",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates if Restricted Admin mode was used (Yes/No). Only for RemoteInteractive logon sessions.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RowKey",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique identifier for an entity within a given partition.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RowsDeleted",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Number of rows deleted as part of an operation.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SamAccountName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Logon name supporting pre-Windows 2000 clients and servers.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ScriptPath",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Path of the account’s logon script.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SecurityDescriptor",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Security settings and permissions information of an object or resource.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Security context under which the service runs when started.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceFileName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of service registered with the Service Control Manager.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the installed service.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceStartType",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Specifies if a service should start automatically or manually.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates the type of service that was registered with the Service Control Manager.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SessionName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the session to which the user was reconnected.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ShareLocalPath",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The local path of accessed network share.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ShareName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of accessed network share. The format is: \\*\\SHARE_NAME.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SidHistory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Contains previous SIDs used for the object if the object was moved from another domain.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceComputerId",
+      "data_type": "Guid",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique identifier assigned to each computer in a Windows domain.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceSystem",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The Log Analytics source system. Value is always 'OpsManager'.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Status",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The reason why logon failed. Often '0xC0000234'.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "StorageAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Sets the storage account access key.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubcategoryGuid",
+      "data_type": "Guid",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The unique GUID of changed subcategory.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubcategoryId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier for a specific type of the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Subject",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Information about the security principal that initiated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Information about the account that is initiating the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectDomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Domain or workgroup to which the subject account belongs.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectKeyIdentifier",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier for a particular certificate subject.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectLogonId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "A unique identifier for the logon session associated with the subject account.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectMachineName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The machine or system from which the event was created.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectMachineSID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID for the machine that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the user account that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectUserSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID for the user account that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional info about logon failure.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemProcessId",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies the process that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemThreadId",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Identifies the thread that generated the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemUserId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "ID of the user responsible for the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TableId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The data table identifier where the event data is stored.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The account targeted by the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetDomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The domain that the target account belongs to.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetInfo",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Additional info about the event target (e.g. file path, registry key).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetLinkedLogonId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Helps link related events by their logon attempt IDs.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetLogonGuid",
+      "data_type": "Guid",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "GUID associated with the logon session.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetLogonId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique identifier associated with the logon session.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetOutboundDomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Domain authenticated against during outbound authentication attempt.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetOutboundUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User account authenticated during outbound authentication attempt.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetServerName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Server name where new process was run. “localhost” if local.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID of the server where the new process was run.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetUser",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User account identifier that generated the new process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the user account that generated the new process.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetUserSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "SID of the user or resource involved in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Task",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The task defined in the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateContent",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Structured content of the event message or notification.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateDSObjectFQDN",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "FQDN of the DS object representing the GPO template.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateInternalName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Internal name of the GPO template.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateOID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique identifier for the template used to create the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateSchemaVersion",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Version of the template schema that defines the data to include with an event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TemplateVersion",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Version of the template that defines the data to include with an event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TenantId",
+      "data_type": "Guid",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Tenant identifier.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeCollected",
+      "data_type": "Datetime",
+      "is_active": false,
+      "sample_value": " ",
+      "column_description": "The time stamp when the event was collected from the machine.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "Datetime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The time stamp when the event was generated on the computer.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TokenElevationType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of token assigned to a new process according to User Account Control Policy.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TransmittedServices",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "List of transmitted services if the logon was a result of a S4U (Service For User) logon. See S4U Info.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Type",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The name of the table.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserAccountControl",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "List of changes in the userAccountControl attribute; one line per change.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserParameters",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "If settings are changed via Active Directory Users and Computers → Dial-in tab, this shows <value changed, but not displayed>. For local accounts, always <value not set>.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserPrincipalName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Internet-style login name based on RFC 822. Typically maps to email.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserWorkstations",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "List of computer names (NetBIOS/DNS) from which the user can log on, separated by commas.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "VendorIds",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "‘Hardware Ids’ attribute of the device (found via Device Manager → Device Properties → Details tab).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Version",
+      "data_type": "Int",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Version number of the event's definition.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "VirtualAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates if the account is a virtual account (e.g., Managed Service Account). Values: ‘Yes’ or ‘No’.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Workstation",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the machine used to perform the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "WorkstationName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Machine name from which a logon attempt was performed.",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "security_events_mapper_first",
+      "header_mapping_list": [
+        {
+          "source_column_name": "@timestamp",
+          "destination_column_name": "TimeGenerated [UTC]",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_channel",
+          "destination_column_name": "Channel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "log_level",
+          "destination_column_name": "Level",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_AuthenticationPackageName",
+          "destination_column_name": "AuthenticationPackageName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_CallerProcessId",
+          "destination_column_name": "CallerProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_CallerProcessName",
+          "destination_column_name": "CallerProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ElevatedToken",
+          "destination_column_name": "ElevatedToken",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_FailureReason",
+          "destination_column_name": "FailureReason",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ImpersonationLevel",
+          "destination_column_name": "ImpersonationLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_IpAddress",
+          "destination_column_name": "IpAddress",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_IpPort",
+          "destination_column_name": "IpPort",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_KeyLength",
+          "destination_column_name": "KeyLength",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LmPackageName",
+          "destination_column_name": "LmPackageName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonGuid",
+          "destination_column_name": "LogonGuid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonProcessName",
+          "destination_column_name": "LogonProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonType",
+          "destination_column_name": "LogonType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_PrivilegeList",
+          "destination_column_name": "PrivilegeList",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ProcessName",
+          "destination_column_name": "Process",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ProcessId",
+          "destination_column_name": "ProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ProcessName",
+          "destination_column_name": "ProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_RestrictedAdminMode",
+          "destination_column_name": "RestrictedAdminMode",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_Status",
+          "destination_column_name": "Status",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectDomainName",
+          "destination_column_name": "SubjectDomainName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectLogonId",
+          "destination_column_name": "SubjectLogonId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectUserName",
+          "destination_column_name": "SubjectUserName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectUserSid",
+          "destination_column_name": "SubjectUserSid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubStatus",
+          "destination_column_name": "SubStatus",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetDomainName",
+          "destination_column_name": "TargetDomainName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetInfo",
+          "destination_column_name": "TargetInfo",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetLinkedLogonId",
+          "destination_column_name": "TargetLinkedLogonId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetLogonGuid",
+          "destination_column_name": "TargetLogonGuid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetLogonId",
+          "destination_column_name": "TargetLogonId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetOutboundDomainName",
+          "destination_column_name": "TargetOutboundDomainName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetOutboundUserName",
+          "destination_column_name": "TargetOutboundUserName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetServerName",
+          "destination_column_name": "TargetServerName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetSid",
+          "destination_column_name": "TargetSid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "TargetUserName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserSid",
+          "destination_column_name": "TargetUserSid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TransmittedServices",
+          "destination_column_name": "TransmittedServices",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_VirtualAccount",
+          "destination_column_name": "VirtualAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_WorkstationName",
+          "destination_column_name": "WorkstationName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_version",
+          "destination_column_name": "Version",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_opcode",
+          "destination_column_name": "Opcode",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_activity_id",
+          "destination_column_name": "Correlation",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_process_pid",
+          "destination_column_name": "SystemProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_process_thread_id",
+          "destination_column_name": "SystemThreadId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "EventRecordId",
+          "destination_column_name": "EventRecordId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_provider_name",
+          "destination_column_name": "EventSourceName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "message",
+          "destination_column_name": "EventData",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "event_code",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetDomainName",
+          "destination_column_name": "Account",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "Account",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "event_provider",
+          "destination_column_name": "EventSourceName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_id",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetDomainName",
+          "destination_column_name": "SubjectAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "SubjectAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetDomainName",
+          "destination_column_name": "TargetAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "TargetAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "timestamp",
+          "destination_column_name": "TimeCollected [UTC]",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_keywords",
+          "destination_column_name": "Keywords",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "AccountType",
+          "transformation_type": "lookup",
+          "lookup_data": {
+            "AccountType": {
+              "System": "machine"
+            }
+          },
+          "script": " "
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonType",
+          "destination_column_name": "LogonTypeName",
+          "transformation_type": "lookup",
+          "lookup_data": {
+            "LogonTypeName": {
+              "Type 2": "Interactive",
+              "Type 3": "Network",
+              "Type 4": "Batch",
+              "Type 5": "Service",
+              "Type 7": "Unlock",
+              "Type 8": "NetworkCleartext",
+              "Type 9": "NewCredentials",
+              "Type 10": "RemoteInteractive",
+              "Type 11": "CachedInteractive"
+            }
+          },
+          "script": " "
+        },
+        {
+          "source_column_name": "log_level",
+          "destination_column_name": "EventLevelName",
+          "transformation_type": "lookup",
+          "lookup_data": {
+            "EventLevelName": {
+              "0": "Log Always",
+              "1": "Critical",
+              "2": "Error",
+              "3": "Warning",
+              "4": "Information",
+              "5": "Verbose",
+              "8": "Success Audit",
+              "16": "Failure Audit"
+            }
+          },
+          "script": " "
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.SchemaDetailsMaster"
+},
+{
+  "_id": {
+    "$oid": "68875079ae3236c81a2fa560"
+  },
+  "schema_name": "tacacs",
+  "schema_description": "tacacs_schema_mapper-description",
+  "schema_category": "tacacs_schema_mapper-category",
+  "header_list": [
+    {
+      "column_name": "EventSourceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Connection Name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Auto Generated ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Authentication/Authorization/Accounting",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventCreatedTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "General status (Completed, Interrupted, etc.)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Domain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OEM",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Severity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FirstOccurrence",
+      "data_type": "Date",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LastOccurrence",
+      "data_type": "Date",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Count",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentEventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PipelineDetails",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Schema",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "Date",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Log event timestamp (UTC)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceVendor",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Log source vendor (Cisco)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceProduct",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Product name (ACS)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Source device IP",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Device hostname",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Username attempting operation",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User identity, if available",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RemoteIpAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "User or endpoint IP address",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountSessionIdentifier",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Unique authentication/accounting session ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SessionDisconnectionCause",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Cause for a connection to be taken offline",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SessionDisconnectionCauseExtention",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Cause for a connection to be taken offline Extention",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SessionElapsedTime",
+      "data_type": "",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Online duration of a user, in seconds.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Protocol (e.g., TACACS+, RADIUS)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthMethod",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Password, certificate, etc.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Success/Failure",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthFailureReason",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Failure code or diagnostic",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationLevel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "TACACS+/AAA privilege at event time",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Command",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "CLI command executed (if applicable)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Policy",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Applied policy or role",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountingStartTime",
+      "data_type": "datetime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Session/accounting start time",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountingEndTime",
+      "data_type": "datetime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Session/accounting end time",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "BytesIn",
+      "data_type": "long",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Incoming bytes during session",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "BytesOut",
+      "data_type": "long",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Outgoing bytes during session",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PacketsIn",
+      "data_type": "long",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Incoming Packets during session",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PacketsOut",
+      "data_type": "long",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Outgoing Packets during session",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Service",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "AAA service requested (e.g., shell, admin login)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AdditionalDetails",
+      "data_type": "dynamic",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Key-value pairs for vendor-extensible fields",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ApplicationProtocol",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The protocol used in the application, such as HTTP, HTTPS, SSHv2, Telnet, POP, IMPA, IMAPS, and so on.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SrcInterfaceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "The network interface used for the connection or session by the source device.",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "tacacs_schema_mapper-first-mapper",
+      "header_mapping_list": [
+        {
+          "source_column_name": "eventId",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "eventType",
+          "destination_column_name": "EventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "domain",
+          "destination_column_name": "Domain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "subDomain",
+          "destination_column_name": "SubDomain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "oem",
+          "destination_column_name": "OEM",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "device_ip",
+          "destination_column_name": "DeviceIP",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "user",
+          "destination_column_name": "AccountName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "src_ip",
+          "destination_column_name": "RemoteIpAddress",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "task_id",
+          "destination_column_name": "AccountSessionIdentifier",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "disc_cause",
+          "destination_column_name": "SessionDisconnectionCause",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "disc_cause_ext",
+          "destination_column_name": "SessionDisconnectionCauseExtention",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "elapsed_time",
+          "destination_column_name": "SessionElapsedTime",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "priv_lvl",
+          "destination_column_name": "AuthenticationLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "cmd",
+          "destination_column_name": "Command",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "bytes_in",
+          "destination_column_name": "BytesIn",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "bytes_out",
+          "destination_column_name": "BytesOut",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "paks_in",
+          "destination_column_name": "PacketsIn",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "paks_out",
+          "destination_column_name": "PacketsOut",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Service",
+          "destination_column_name": "Service",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "protocol",
+          "destination_column_name": "ApplicationProtocol",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "terminal",
+          "destination_column_name": "SrcInterfaceName",
+          "transformation_type": "one_two_one"
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.SchemaDetailsMaster"
+},
+{
+  "_id": {
+    "$oid": "68ad8ad4eaa1d218adb6201e"
+  },
+  "schema_name": "ip_nms",
+  "schema_description": "ip_nms-description",
+  "schema_category": "ip_nms-category",
+  "header_list": [
+    {
+      "column_name": "EventSourceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Connection Name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Auto Generated ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Authentication/Authorization/Accounting",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventCreatedTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "General status (Completed, Interrupted, etc.)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Domain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OEM",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Severity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FirstOccurrence",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LastOccurrence",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Count",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentEventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PipelineID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Schema",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Log event timestamp (UTC)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Device hostname",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventClassification",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Grouped name for related events based on behavior or impact.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Source device IP",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Description",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LocationSiteName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AcknowledgementStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OtherInformation",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClearanceStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TrailLevel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PossibleCausesName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceLevel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Interface_instance",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "ip_nms-first-mapper",
+      "header_mapping_list": [
+        {
+          "source_column_name": "eventId",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "eventType",
+          "destination_column_name": "EventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "domain",
+          "destination_column_name": "Domain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "subDomain",
+          "destination_column_name": "SubDomain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "oem",
+          "destination_column_name": "OEM",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_instance",
+          "destination_column_name": "DeviceName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_instance",
+          "destination_column_name": "DeviceIP",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "annotations_description",
+          "destination_column_name": "Description",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_severity",
+          "destination_column_name": "Severity",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "generatorURL",
+          "destination_column_name": "OtherInformation",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "status",
+          "destination_column_name": "ClearanceStatus",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_alertname",
+          "destination_column_name": "TrailLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_severity or fixed SLA map",
+          "destination_column_name": "ServiceLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_ifIndex",
+          "destination_column_name": "Object Type",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "labels_ifIndex",
+          "destination_column_name": "Interface_instance",
+          "transformation_type": "one_two_one"
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.SchemaDetailsMaster"
+},
+{
+  "_id": {
+    "$oid": "689dc72667bd77ff19409f03"
+  },
+  "schema_name": "nce_fault",
+  "schema_description": "nce_fault_shema_mapper-description",
+  "schema_category": "nce_fault_shema_mapper-category",
+  "header_list": [
+    {
+      "column_name": "EventSourceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Connection Name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Auto Generated ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Authentication/Authorization/Accounting",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventCreatedTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "General status (Completed, Interrupted, etc.)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "domain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OEM",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Severity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FirstOccurrence",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LastOccurrence",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Count",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentEventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PipelineID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Schema",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "DateTime",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Log event timestamp (UTC)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Device hostname",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventClassification",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Grouped name for related events based on behavior or impact.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Source device IP",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Location",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Physical or logical location of the device/event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AcknowledgementStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Whether the event/alarm is acknowledged or not.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OtherInformation",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Any additional data not covered by other fields.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NEAlias",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Alias name of the Network Element (e.g., human-readable label).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ClearanceStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates if the event has been cleared (e.g., Cleared, Uncleared).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TrailLevel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Network trail level (e.g., OTU2) showing the transport path or logical layer.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PossibleCausesName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Known or predicted root causes for the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ServiceLevel",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Indicates whether the event affects a service (e.g., L2, L3, Application).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Type of object the event is related to (e.g., Interface, Port, Device).",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SiteName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Name of the site or branch where the device/event is located.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Department",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "Internal team or business unit associated with the event.",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NCEEventType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NCEAlarmId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NCEAlarmSource",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": " ",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "nce_fault_shema_mapper-first-mapper",
+      "header_mapping_list": [
+        {
+          "source_column_name": "eventId",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "eventType",
+          "destination_column_name": "EventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "domain",
+          "destination_column_name": "domain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "subDomain",
+          "destination_column_name": "SubDomain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "oem",
+          "destination_column_name": "OEM",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_perceivedSeverity",
+          "destination_column_name": "Severity",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_aliasNameList_alias_aliasName",
+          "destination_column_name": "DeviceName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_acknowledgeIndication",
+          "destination_column_name": "AcknowledgementStatus",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_additionalText",
+          "destination_column_name": "OtherInformation",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_aliasNameList_alias_aliasName",
+          "destination_column_name": "NEAlias",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_isClearable",
+          "destination_column_name": "ClearanceStatus",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_layerRate",
+          "destination_column_name": "TrailLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_nativeProbableCause",
+          "destination_column_name": "PossibleCausesName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_serviceAffecting",
+          "destination_column_name": "ServiceLevel",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_heartbeat_objectType",
+          "destination_column_name": "ObjectType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_X733_EventType",
+          "destination_column_name": "NCEEventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_X733_AdditionalInformation_nv_value",
+          "destination_column_name": "NCEAlarmId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "Body_notify_message_alarm_aliasNameList_alias_aliasValue",
+          "destination_column_name": "NCEAlarmSource",
+          "transformation_type": "one_two_one"
+        }
+      ]
+    }
+  ],
+  "_class": "com.in2it.cats.adapter.entity.SchemaDetailsMaster"
+},
+{
+  "_id": {
+    "$oid": "6965d45826feca508ed4c832"
+  },
+  "schema_name": "windows_events",
+  "schema_description": "windows_events-description",
+  "schema_category": "windows_events-category",
+  "header_list": [
+    {
+      "column_name": "EventSourceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventCreatedTime",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Domain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OEM",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogCategory",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Severity",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FirstOccurrence",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LastOccurrence",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Count",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentEventID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PipelineID",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Schema",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventClassification",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DeviceIP",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeGenerated",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Time when the event was generated on the source system (UTC)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TimeCollected",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Time when the event was collected by the logging platform",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "WindowsEventId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Windows Event ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Level",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Numeric severity level of the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "EventLevelName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Human-readable severity level",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Opcode",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Operation code associated with the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Keywords",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Keywords used for event classification",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CorrelationId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Correlation identifier for related events",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Message",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Raw event message",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceSystem",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Source system that generated the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SourceComputerId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Unique identifier of the source computer",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AgentName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Name of the log collection agent",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ManagementGroupName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Management group associated with the system",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "MG",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Short management group identifier",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ResourceId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Cloud or infrastructure resource identifier",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Account associated with the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountDomain",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Domain of the account",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AccountType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Type of account (User, Machine, Service)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "User who initiated the action",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectUserSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "SID of the initiating user",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectDomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Domain of the initiating user",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubjectLogonId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Logon session identifier of the subject",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetUserName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "User account targeted by the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetUserSid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "SID of the target user",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetDomainName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Domain of the target account",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetLogonId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Logon session ID of the target",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TargetLogonGuid",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "GUID of the target logon",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SamAccountName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "SAM-compatible account name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "UserPrincipalName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "User Principal Name (UPN)",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Numeric Windows logon type",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonTypeName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Human-readable logon type",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "LogonProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Process that performed the logon",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationPackageName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Authentication package used",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AuthenticationType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Authentication mechanism",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ElevatedToken",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Indicates elevated privilege usage",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RestrictedAdminMode",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Indicates Restricted Admin mode",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "VirtualAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Indicates virtual account usage",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "FailureReason",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Reason for authentication or operation failure",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Status",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Status code of the operation",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SubStatus",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Sub-status code",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "IpAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "IP address of the client",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "IpPort",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Client network port",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RemoteIpAddress",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Remote IP address",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RemotePort",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Remote port",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "WorkstationName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Workstation name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Process ID that generated the event",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Name of the process",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ParentProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Parent process name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CallerProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "ID of the calling process",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CallerProcessName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Name of the calling process",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "CommandLine",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Full command-line string",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PrivilegeList",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Privileges associated with the user or process",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Name of the affected object",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Type of object affected",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "ObjectServer",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Server hosting the object",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OperationType",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Operation performed",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "New value after modification",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Value before modification",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "NewUacValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "New User Account Control value",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "OldUacValue",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Old User Account Control value",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "DomainPolicyChanged",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Indicates domain policy change",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "PartitionKey",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Storage partition key",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "RowKey",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Storage row key",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "StorageAccount",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Storage account name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AzureDeploymentId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Azure deployment identifier",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "AzureTableName",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Azure table name",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "TableId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Logical table identifier",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemProcessId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Operating system process ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemThreadId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Operating system thread ID",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "Version",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Event schema or log version",
+      "encrypted": false,
+      "masked": true
+    },
+    {
+      "column_name": "SystemUserId",
+      "data_type": "String",
+      "is_active": true,
+      "sample_value": "",
+      "column_description": "Internal system user identifier",
+      "encrypted": false,
+      "masked": true
+    }
+  ],
+  "mapping_list": [
+    {
+      "mapper_name": "windows_events-first-mapper",
+      "header_mapping_list": [
+        {
+          "source_column_name": "eventId",
+          "destination_column_name": "EventID",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "eventType",
+          "destination_column_name": "EventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "domain",
+          "destination_column_name": "Domain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "subDomain",
+          "destination_column_name": "SubDomain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "oem",
+          "destination_column_name": "OEM",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "TimeGenerated",
+          "destination_column_name": "TimeGenerated",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "TimeCollected",
+          "destination_column_name": "TimeCollected",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_id",
+          "destination_column_name": "WindowsEventId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "log_level",
+          "destination_column_name": "Level",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "log_level_name",
+          "destination_column_name": "EventLevelName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_opcode",
+          "destination_column_name": "Opcode",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_keywords_0",
+          "destination_column_name": "Keywords",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_activity_id",
+          "destination_column_name": "CorrelationId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_Type",
+          "destination_column_name": "EventType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "message",
+          "destination_column_name": "Message",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SourceSystem",
+          "destination_column_name": "SourceSystem",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_computer_name",
+          "destination_column_name": "DeviceName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SourceComputerId",
+          "destination_column_name": "SourceComputerId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "agent_name",
+          "destination_column_name": "AgentName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "ManagementGroupName",
+          "destination_column_name": "ManagementGroupName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "MG",
+          "destination_column_name": "MG",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "_ResourceId",
+          "destination_column_name": "ResourceId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AccountName",
+          "destination_column_name": "AccountName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AccountDomain",
+          "destination_column_name": "AccountDomain",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AccountType",
+          "destination_column_name": "AccountType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectUserName",
+          "destination_column_name": "SubjectUserName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectUserSid",
+          "destination_column_name": "SubjectUserSid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectDomainName",
+          "destination_column_name": "SubjectDomainName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubjectLogonId",
+          "destination_column_name": "SubjectLogonId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserName",
+          "destination_column_name": "TargetUserName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetUserSid",
+          "destination_column_name": "TargetUserSid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetDomainName",
+          "destination_column_name": "TargetDomainName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetLogonId",
+          "destination_column_name": "TargetLogonId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_TargetLogonGuid",
+          "destination_column_name": "TargetLogonGuid",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SamAccountName",
+          "destination_column_name": "SamAccountName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "UserPrincipalName",
+          "destination_column_name": "UserPrincipalName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonType",
+          "destination_column_name": "LogonType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonTypeName",
+          "destination_column_name": "LogonTypeName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_LogonProcessName",
+          "destination_column_name": "LogonProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_AuthenticationPackageName",
+          "destination_column_name": "AuthenticationPackageName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AuthenticationType",
+          "destination_column_name": "AuthenticationType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ElevatedToken",
+          "destination_column_name": "ElevatedToken",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_RestrictedAdminMode",
+          "destination_column_name": "RestrictedAdminMode",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_VirtualAccount",
+          "destination_column_name": "VirtualAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_FailureReason",
+          "destination_column_name": "FailureReason",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_Status",
+          "destination_column_name": "Status",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_SubStatus",
+          "destination_column_name": "SubStatus",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_IpAddress",
+          "destination_column_name": "IpAddress",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_IpPort",
+          "destination_column_name": "IpPort",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "RemoteIpAddress",
+          "destination_column_name": "RemoteIpAddress",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "RemotePort",
+          "destination_column_name": "RemotePort",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_WorkstationName",
+          "destination_column_name": "WorkstationName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ProcessId",
+          "destination_column_name": "ProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ProcessName",
+          "destination_column_name": "ProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_ParentProcessName",
+          "destination_column_name": "ParentProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_CallerProcessId",
+          "destination_column_name": "CallerProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_CallerProcessName",
+          "destination_column_name": "CallerProcessName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "CommandLine",
+          "destination_column_name": "CommandLine",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_event_data_PrivilegeList",
+          "destination_column_name": "PrivilegeList",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "ObjectName",
+          "destination_column_name": "ObjectName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "ObjectType",
+          "destination_column_name": "ObjectType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "ObjectServer",
+          "destination_column_name": "ObjectServer",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "OperationType",
+          "destination_column_name": "OperationType",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "NewValue",
+          "destination_column_name": "NewValue",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "OldValue",
+          "destination_column_name": "OldValue",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "NewUacValue",
+          "destination_column_name": "NewUacValue",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "OldUacValue",
+          "destination_column_name": "OldUacValue",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "DomainPolicyChanged",
+          "destination_column_name": "DomainPolicyChanged",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "PartitionKey",
+          "destination_column_name": "PartitionKey",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "RowKey",
+          "destination_column_name": "RowKey",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "StorageAccount",
+          "destination_column_name": "StorageAccount",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AzureDeploymentID",
+          "destination_column_name": "AzureDeploymentId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "AzureTableName",
+          "destination_column_name": "AzureTableName",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "TableId",
+          "destination_column_name": "TableId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SystemProcessId",
+          "destination_column_name": "SystemProcessId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SystemThreadId",
+          "destination_column_name": "SystemThreadId",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "winlog_version",
+          "destination_column_name": "Version",
+          "transformation_type": "one_two_one"
+        },
+        {
+          "source_column_name": "SystemUserId",
+          "destination_column_name": "SystemUserId",
+          "transformation_type": "one_two_one"
+        }
+      ]
+    }
+  ]
+}]

@@ -1,0 +1,19 @@
+[{
+  "_id": {
+    "$oid": "6954ef39365838a9eabb652f"
+  },
+  "ciMappingDetails": {
+    "nce_fault1": {
+      "iserve-ci-details": {
+        "OEM": "brand_id_friendlyname",
+        "chunkType": "powerB_id_obsolescence_flag"
+      }
+    },
+    "syslog1": {
+      "iserve-ci-details": {
+        "OEM": "brand_id_friendlyname",
+        "EventID": "brand_name"
+      }
+    }
+  }
+}]

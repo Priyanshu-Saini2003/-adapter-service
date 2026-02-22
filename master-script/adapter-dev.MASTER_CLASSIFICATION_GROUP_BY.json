@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "67b2d0b17e76329d291c73a6"
+  },
+  "group_by_name": "Payload Based",
+  "isCustom": false
+},
+{
+  "_id": {
+    "$oid": "67b2d0b17e76329d291c73a7"
+  },
+  "group_by_name": "Threshold Based",
+  "isCustom": false
+}]

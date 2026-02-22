@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "67b5d84027e4d910d63c74a7"
+  },
+  "name": "is greater than"
+},
+{
+  "_id": {
+    "$oid": "67b5d84027e4d910d63c74a8"
+  },
+  "name": "is fewer than"
+},
+{
+  "_id": {
+    "$oid": "67b5d84027e4d910d63c74a9"
+  },
+  "name": "is equal to"
+},
+{
+  "_id": {
+    "$oid": "67b5d84027e4d910d63c74aa"
+  },
+  "name": "is not equal to"
+}]

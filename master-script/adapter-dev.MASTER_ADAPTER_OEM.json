@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "67dbe36d4978ce70933157e1"
+  },
+  "name": "HUAWEI"
+},
+{
+  "_id": {
+    "$oid": "67dbe42f4978ce70933157e2"
+  },
+  "name": "CISCO"
+},
+{
+  "_id": {
+    "$oid": "67dbe46f4978ce70933157e3"
+  },
+  "name": "SYSLOG"
+},
+{
+  "_id": {
+    "$oid": "67f8d37e666b0120707f9dbd"
+  },
+  "name": "OPENNMS"
+},
+{
+  "_id": {
+    "$oid": "6801dc98b87ffa18739235d7"
+  },
+  "name": "SNMP TRAPS"
+},
+{
+  "_id": {
+    "$oid": "6801dca9b87ffa18739235d9"
+  },
+  "name": "LINUX"
+},
+{
+  "_id": {
+    "$oid": "6801dcbfb87ffa18739235db"
+  },
+  "name": "LDAP"
+},
+{
+  "_id": {
+    "$oid": "6801dccfb87ffa18739235dd"
+  },
+  "name": "WINDOWS"
+},
+{
+  "_id": {
+    "$oid": "6801dce2b87ffa18739235df"
+  },
+  "name": "NCE"
+},
+{
+  "_id": {
+    "$oid": "680f4ca8ddc1180032239616"
+  },
+  "name": "MSSQL"
+},
+{
+  "_id": {
+    "$oid": "682b0727e00c07a6d8f61b1e"
+  },
+  "name": "TACAS"
+},
+{
+  "_id": {
+    "$oid": "682b076de00c07a6d8f61b24"
+  },
+  "name": "POSTGRESQL"
+},
+{
+  "_id": {
+    "$oid": "685e37209b5656997b3ae8ba"
+  },
+  "name": "Custom"
+}]
